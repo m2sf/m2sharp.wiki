@@ -106,8 +106,8 @@
 #### simpleFormalType ####
 ![Case Labels](https://github.com/m2sf/m2sharp/blob/master/png/simpleFormalType.png)
 
-#### attribFormalType ####
-![Attributed Formal Type](https://github.com/m2sf/m2sharp/blob/master/png/attribFormalType.png)
+#### attributedFormalType ####
+![Attributed Formal Type](https://github.com/m2sf/m2sharp/blob/master/png/attributedFormalType.png)
 
 #### procedureHeader ####
 ![Procedure Header](https://github.com/m2sf/m2sharp/blob/master/png/procedureHeader.png)
