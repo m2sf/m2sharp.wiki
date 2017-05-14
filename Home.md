@@ -7,7 +7,7 @@ The objective of this project is to develop a highly portable, reliable, readabl
 
 ### Purpose ###
 
-The purpose of the new M2Sharp compiler is to provide a means:
+The purpose of the M2Sharp compiler is to provide a means:
 
 * to compile and run program examples from early Modula-2 books (PIM3/PIM4), in particular works by Wirth.
 * to develop, build and bootstrap a .NET compiler for Modula-2 Revision 2010 written in a subset of M2 R10.
