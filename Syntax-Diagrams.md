@@ -72,3 +72,46 @@
 
 #### fieldList ####
 ![Field List](https://github.com/m2sf/m2sharp/blob/master/png/fieldList.png)
+
+#### variantRecordType ####
+![Variant Record Type](https://github.com/m2sf/m2sharp/blob/master/png/variantRecordType.png)
+
+#### variantFieldListSeq ####
+![Variant Record Field List Sequence](https://github.com/m2sf/m2sharp/blob/master/png/variantFieldListSeq.png)
+
+#### variantFieldList ####
+![Variant Record Field List](https://github.com/m2sf/m2sharp/blob/master/png/variantFieldList.png)
+
+#### variantFields ####
+![Variant Fields](https://github.com/m2sf/m2sharp/blob/master/png/variantFields.png)
+
+#### variant ####
+![Variant](https://github.com/m2sf/m2sharp/blob/master/png/variant.png)
+
+#### caseLabelList ####
+![Case Label List](https://github.com/m2sf/m2sharp/blob/master/png/caseLabelList.png)
+
+#### caseLabels ####
+![Case Labels](https://github.com/m2sf/m2sharp/blob/master/png/caseLabels.png)
+
+#### pointerType ####
+![Pointer Type](https://github.com/m2sf/m2sharp/blob/master/png/pointerType.png)
+
+#### procedureType ####
+![Procedure Type](https://github.com/m2sf/m2sharp/blob/master/png/procedureType.png)
+
+#### formalType ####
+![Formal Type](https://github.com/m2sf/m2sharp/blob/master/png/formalType.png)
+
+#### simpleFormalType ####
+![Case Labels](https://github.com/m2sf/m2sharp/blob/master/png/simpleFormalType.png)
+
+#### attribFormalType ####
+![Attributed Formal Type](https://github.com/m2sf/m2sharp/blob/master/png/attribFormalType.png)
+
+#### procedureHeader ####
+![Procedure Header](https://github.com/m2sf/m2sharp/blob/master/png/procedureHeader.png)
+
+#### procedureSignature ####
+![Procedure Signature](https://github.com/m2sf/m2sharp/blob/master/png/procedureSignature.png)
+
