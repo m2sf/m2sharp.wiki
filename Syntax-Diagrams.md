@@ -114,10 +114,16 @@
 ![Formal Type](https://github.com/m2sf/m2sharp/blob/master/png/formalType.png)
 
 #### simpleFormalType ####
+![Case Labels](https://github.com/m2sf/m2sharp/blob/master/png/simpleFormalTypePIM.png)
+<br>&nbsp;<sub>**&bigtriangleup; PIM dialects only**</sub>
 ![Case Labels](https://github.com/m2sf/m2sharp/blob/master/png/simpleFormalType.png)
+<br>&nbsp;<sub>**&bigtriangleup; Extended dialect only**</sub>
 
 #### attributedFormalType ####
+![Attributed Formal Type](https://github.com/m2sf/m2sharp/blob/master/png/attributedFormalTypePIM.png)
+<br>&nbsp;<sub>**&bigtriangleup; PIM dialects only**</sub>
 ![Attributed Formal Type](https://github.com/m2sf/m2sharp/blob/master/png/attributedFormalType.png)
+<br>&nbsp;<sub>**&bigtriangleup; Extended dialect only**</sub>
 
 #### procedureHeader ####
 ![Procedure Header](https://github.com/m2sf/m2sharp/blob/master/png/procedureHeader.png)
@@ -129,7 +135,10 @@
 ![Formal Parameters](https://github.com/m2sf/m2sharp/blob/master/png/formalParams.png)
 
 #### simpleFormalParams ####
+![Simple Formal Parameters](https://github.com/m2sf/m2sharp/blob/master/png/simpleFormalParamsPIM.png)
+<br>&nbsp;<sub>**&bigtriangleup; PIM dialects only**</sub>
 ![Simple Formal Parameters](https://github.com/m2sf/m2sharp/blob/master/png/simpleFormalParams.png)
+<br>&nbsp;<sub>**&bigtriangleup; Extended dialect only**</sub>
 
 #### attribFormalParams ####
 ![Attributed Formal Parameters](https://github.com/m2sf/m2sharp/blob/master/png/attribFormalParams.png)
