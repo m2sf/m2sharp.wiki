@@ -64,19 +64,11 @@
 #### arrayType ####
 ![Array Type](https://github.com/m2sf/m2sharp/blob/master/png/arrayType.png)
 
-#### extensibleRecordType ####
-![Extensible Record Type](https://github.com/m2sf/m2sharp/blob/master/png/extensibleRecordType.png)
-<br>&nbsp;<sub>**&bigtriangleup; Extended dialect only**</sub>
+#### recordType (PIM) ####
+![Record Type](https://github.com/m2sf/m2sharp/blob/master/png/recordTypePIM.png)
 
-#### baseType ####
-![Base Type](https://github.com/m2sf/m2sharp/blob/master/png/baseType.png)
-<br>&nbsp;<sub>**&bigtriangleup; Extended dialect only**</sub>
-
-#### fieldListSequence ####
-![Field List Sequence](https://github.com/m2sf/m2sharp/blob/master/png/fieldListSequence.png)
-
-#### fieldList ####
-![Field List](https://github.com/m2sf/m2sharp/blob/master/png/fieldList.png)
+#### recordType (Extended) ####
+![Record Type](https://github.com/m2sf/m2sharp/blob/master/png/recordType.png)
 
 #### variantRecordType ####
 ![Variant Record Type](https://github.com/m2sf/m2sharp/blob/master/png/variantRecordType.png)
@@ -103,6 +95,20 @@
 
 #### caseLabels ####
 ![Case Labels](https://github.com/m2sf/m2sharp/blob/master/png/caseLabels.png)
+
+#### extensibleRecordType ####
+![Extensible Record Type](https://github.com/m2sf/m2sharp/blob/master/png/extensibleRecordType.png)
+<br>&nbsp;<sub>**&bigtriangleup; Extended dialect only**</sub>
+
+#### baseType ####
+![Base Type](https://github.com/m2sf/m2sharp/blob/master/png/baseType.png)
+<br>&nbsp;<sub>**&bigtriangleup; Extended dialect only**</sub>
+
+#### fieldListSequence ####
+![Field List Sequence](https://github.com/m2sf/m2sharp/blob/master/png/fieldListSequence.png)
+
+#### fieldList ####
+![Field List](https://github.com/m2sf/m2sharp/blob/master/png/fieldList.png)
 
 #### pointerType ####
 ![Pointer Type](https://github.com/m2sf/m2sharp/blob/master/png/pointerType.png)
