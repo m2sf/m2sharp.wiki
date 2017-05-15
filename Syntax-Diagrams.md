@@ -307,8 +307,16 @@
 #### simpleExpression ####
 ![Simple Expression](https://github.com/m2sf/m2sharp/blob/master/png/simpleExpression.png)
 
-#### operL2 ####
+#### operL2 (PIM) ####
+![Level-2 Operator](https://github.com/m2sf/m2sharp/blob/master/png/operL2PIM.png)
+<br>&nbsp;<sup>**&bigtriangleup; PIM dialects only**</sup>
+
+#### operL2 (Extended) ####
 ![Level-2 Operator](https://github.com/m2sf/m2sharp/blob/master/png/operL2.png)
+<br>&nbsp;<sup>**&bigtriangleup; Extended dialect only**</sup>
+
+#### setDiffOp ####
+![Set Difference Operator](https://github.com/m2sf/m2sharp/blob/master/png/setDiffOp.png)
 
 #### term ####
 ![Term](https://github.com/m2sf/m2sharp/blob/master/png/term.png)
