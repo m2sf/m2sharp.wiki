@@ -20,6 +20,7 @@
 
 #### unqualifiedImport ####
 ![Unqualified Import](https://github.com/m2sf/m2sharp/blob/master/png/unqualifiedImport.png)
+<small>*PIM only*</small>
 
 #### identList ####
 ![Identifier List](https://github.com/m2sf/m2sharp/blob/master/png/identList.png)
