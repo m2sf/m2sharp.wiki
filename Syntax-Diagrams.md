@@ -220,11 +220,21 @@
 #### statementSequence ####
 ![Statement Sequence](https://github.com/m2sf/m2sharp/blob/master/png/statementSequence.png)
 
-#### statement ####
-![Statement](https://github.com/m2sf/m2sharp/blob/master/png/statement.png)
+#### statement (PIM) ####
+![Statement](https://github.com/m2sf/m2sharp/blob/master/png/statementPIM.png)
+<br>&nbsp;<sup>**&bigtriangleup; PIM dialects only**</sup>
 
-#### assignmentOrProcCall ####
+#### statement (Extended) ####
+![Statement](https://github.com/m2sf/m2sharp/blob/master/png/statement.png)
+<br>&nbsp;<sup>**&bigtriangleup; Extended dialect only**</sup>
+
+#### assignmentOrProcCall (PIM) ####
+![Assignment Or Procedure Call](https://github.com/m2sf/m2sharp/blob/master/png/assignmentOrProcCallPIM.png)
+<br>&nbsp;<sup>**&bigtriangleup; PIM dialects only**</sup>
+
+#### assignmentOrProcCall (Extended) ####
 ![Assignment Or Procedure Call](https://github.com/m2sf/m2sharp/blob/master/png/assignmentOrProcCall.png)
+<br>&nbsp;<sup>**&bigtriangleup; Extended dialect only**</sup>
 
 #### actualParameters ####
 ![Actual Parameters](https://github.com/m2sf/m2sharp/blob/master/png/actualParameters.png)
