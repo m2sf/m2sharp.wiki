@@ -11,11 +11,11 @@
 
 #### import (PIM) ####
 ![Import](https://github.com/m2sf/m2sharp/blob/master/png/importPIM.png)
-<br>&nbsp;<super>**&bigtriangleup; PIM dialects only**</sub>
+<br>&nbsp;<sup>**&bigtriangleup; PIM dialects only**</sup>
 
 #### import (Extended) ####
 ![Import](https://github.com/m2sf/m2sharp/blob/master/png/import.png)
-<br>&nbsp;<super>**&bigtriangleup; Extended dialect only**</sub>
+<br>&nbsp;<sup>**&bigtriangleup; Extended dialect only**</sup>
 
 #### qualifiedImport ####
 ![Qualified Import](https://github.com/m2sf/m2sharp/blob/master/png/qualifiedImport.png)
@@ -25,7 +25,7 @@
 
 #### unqualifiedImport ####
 ![Unqualified Import](https://github.com/m2sf/m2sharp/blob/master/png/unqualifiedImport.png)
-<br>&nbsp;<super>**&bigtriangleup; PIM dialects only**</sub>
+<br>&nbsp;<sup>**&bigtriangleup; PIM dialects only**</sup>
 
 #### identList ####
 ![Identifier List](https://github.com/m2sf/m2sharp/blob/master/png/identList.png)
