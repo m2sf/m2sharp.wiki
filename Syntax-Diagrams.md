@@ -66,9 +66,11 @@
 
 #### recordType (PIM) ####
 ![Record Type](https://github.com/m2sf/m2sharp/blob/master/png/recordTypePIM.png)
+<br>&nbsp;<sub>**&bigtriangleup; PIM dialects only**</sub>
 
 #### recordType (Extended) ####
 ![Record Type](https://github.com/m2sf/m2sharp/blob/master/png/recordType.png)
+<br>&nbsp;<sub>**&bigtriangleup; Extended dialect only**</sub>
 
 #### variantRecordType ####
 ![Variant Record Type](https://github.com/m2sf/m2sharp/blob/master/png/variantRecordType.png)
