@@ -20,7 +20,7 @@
 
 #### unqualifiedImport ####
 ![Unqualified Import](https://github.com/m2sf/m2sharp/blob/master/png/unqualifiedImport.png)
-<br><sub>**PIM only**</sub>
+<br>&nbsp;<sub>**&bigtriangleup; PIM dialects only**</sub>
 
 #### identList ####
 ![Identifier List](https://github.com/m2sf/m2sharp/blob/master/png/identList.png)
@@ -66,6 +66,7 @@
 
 #### extensibleRecordType ####
 ![Extensible Record Type](https://github.com/m2sf/m2sharp/blob/master/png/extensibleRecordType.png)
+<br>&nbsp;<sub>**&bigtriangleup; Extended dialect only**</sub>
 
 #### baseType ####
 ![Base Type](https://github.com/m2sf/m2sharp/blob/master/png/baseType.png)
@@ -78,18 +79,23 @@
 
 #### variantRecordType ####
 ![Variant Record Type](https://github.com/m2sf/m2sharp/blob/master/png/variantRecordType.png)
+<br>&nbsp;<sub>**&bigtriangleup; PIM dialects only**</sub>
 
 #### variantFieldListSeq ####
 ![Variant Record Field List Sequence](https://github.com/m2sf/m2sharp/blob/master/png/variantFieldListSeq.png)
+<br>&nbsp;<sub>**&bigtriangleup; PIM dialects only**</sub>
 
 #### variantFieldList ####
 ![Variant Record Field List](https://github.com/m2sf/m2sharp/blob/master/png/variantFieldList.png)
+<br>&nbsp;<sub>**&bigtriangleup; PIM dialects only**</sub>
 
 #### variantFields ####
 ![Variant Fields](https://github.com/m2sf/m2sharp/blob/master/png/variantFields.png)
+<br>&nbsp;<sub>**&bigtriangleup; PIM dialects only**</sub>
 
 #### variant ####
 ![Variant](https://github.com/m2sf/m2sharp/blob/master/png/variant.png)
+<br>&nbsp;<sub>**&bigtriangleup; PIM dialects only**</sub>
 
 #### caseLabelList ####
 ![Case Label List](https://github.com/m2sf/m2sharp/blob/master/png/caseLabelList.png)
@@ -135,6 +141,7 @@
 
 #### modulePriority ####
 ![Module Priority](https://github.com/m2sf/m2sharp/blob/master/png/modulePriority.png)
+<br>&nbsp;<sub>**&bigtriangleup; PIM dialects only**</sub>
 
 #### block ####
 ![Block](https://github.com/m2sf/m2sharp/blob/master/png/block.png)
@@ -147,12 +154,15 @@
 
 #### varSizeRecordType ####
 ![Variable Size Record Type](https://github.com/m2sf/m2sharp/blob/master/png/varSizeRecordType.png)
+<br>&nbsp;<sub>**&bigtriangleup; Extended dialect only**</sub>
 
 #### indeterminateField ####
 ![Indeterminate Field](https://github.com/m2sf/m2sharp/blob/master/png/indeterminateField.png)
+<br>&nbsp;<sub>**&bigtriangleup; Extended dialect only**</sub>
 
 #### sizeFieldIdent ####
 ![Size Field Identifier](https://github.com/m2sf/m2sharp/blob/master/png/sizeFieldIdent.png)
+<br>&nbsp;<sub>**&bigtriangleup; Extended dialect only**</sub>
 
 #### variableDeclaration ####
 ![Variable Declaration](https://github.com/m2sf/m2sharp/blob/master/png/variableDeclaration.png)
@@ -162,9 +172,11 @@
 
 #### moduleDeclaration ####
 ![Module Declaration](https://github.com/m2sf/m2sharp/blob/master/png/moduleDeclaration.png)
+<br>&nbsp;<sub>**&bigtriangleup; PIM dialects only**</sub>
 
 #### export ####
 ![Export](https://github.com/m2sf/m2sharp/blob/master/png/export.png)
+<br>&nbsp;<sub>**&bigtriangleup; PIM dialects only**</sub>
 
 #### statementSequence ####
 ![Statement Sequence](https://github.com/m2sf/m2sharp/blob/master/png/statementSequence.png)
@@ -186,6 +198,7 @@
 
 #### withStatement ####
 ![WITH Statement](https://github.com/m2sf/m2sharp/blob/master/png/withStatement.png)
+<br>&nbsp;<sub>**&bigtriangleup; PIM dialects only**</sub>
 
 #### ifStatement ####
 ![IF Statement](https://github.com/m2sf/m2sharp/blob/master/png/ifStatement.png)
