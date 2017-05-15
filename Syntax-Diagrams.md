@@ -236,6 +236,10 @@
 ![Assignment Or Procedure Call](https://github.com/m2sf/m2sharp/blob/master/png/assignmentOrProcCall.png)
 <br>&nbsp;<sup>**&bigtriangleup; Extended dialect only**</sup>
 
+#### incOrDecSuffix ####
+![Actual Parameters](https://github.com/m2sf/m2sharp/blob/master/png/incOrDecSuffix.png)
+<br>&nbsp;<sup>**&bigtriangleup; Extended dialect only**</sup>
+
 #### actualParameters ####
 ![Actual Parameters](https://github.com/m2sf/m2sharp/blob/master/png/actualParameters.png)
 
