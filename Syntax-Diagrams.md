@@ -71,31 +71,31 @@
 
 #### recordType (PIM) ####
 ![Record Type](https://github.com/m2sf/m2sharp/blob/master/png/recordTypePIM.png)
-<br>&nbsp;<sub>**&bigtriangleup; PIM dialects only**</sub>
+<br>&nbsp;<sup>**&bigtriangleup; PIM dialects only**</sup>
 
 #### recordType (Extended) ####
 ![Record Type](https://github.com/m2sf/m2sharp/blob/master/png/recordType.png)
-<br>&nbsp;<sub>**&bigtriangleup; Extended dialect only**</sub>
+<br>&nbsp;<sup>**&bigtriangleup; Extended dialect only**</sup>
 
 #### variantRecordType ####
 ![Variant Record Type](https://github.com/m2sf/m2sharp/blob/master/png/variantRecordType.png)
-<br>&nbsp;<sub>**&bigtriangleup; PIM dialects only**</sub>
+<br>&nbsp;<sup>**&bigtriangleup; PIM dialects only**</sup>
 
 #### variantFieldListSeq ####
 ![Variant Record Field List Sequence](https://github.com/m2sf/m2sharp/blob/master/png/variantFieldListSeq.png)
-<br>&nbsp;<sub>**&bigtriangleup; PIM dialects only**</sub>
+<br>&nbsp;<sup>**&bigtriangleup; PIM dialects only**</sup>
 
 #### variantFieldList ####
 ![Variant Record Field List](https://github.com/m2sf/m2sharp/blob/master/png/variantFieldList.png)
-<br>&nbsp;<sub>**&bigtriangleup; PIM dialects only**</sub>
+<br>&nbsp;<sup>**&bigtriangleup; PIM dialects only**</sup>
 
 #### variantFields ####
 ![Variant Fields](https://github.com/m2sf/m2sharp/blob/master/png/variantFields.png)
-<br>&nbsp;<sub>**&bigtriangleup; PIM dialects only**</sub>
+<br>&nbsp;<sup>**&bigtriangleup; PIM dialects only**</sup>
 
 #### variant ####
 ![Variant](https://github.com/m2sf/m2sharp/blob/master/png/variant.png)
-<br>&nbsp;<sub>**&bigtriangleup; PIM dialects only**</sub>
+<br>&nbsp;<sup>**&bigtriangleup; PIM dialects only**</sup>
 
 #### caseLabelList ####
 ![Case Label List](https://github.com/m2sf/m2sharp/blob/master/png/caseLabelList.png)
@@ -105,11 +105,11 @@
 
 #### extensibleRecordType ####
 ![Extensible Record Type](https://github.com/m2sf/m2sharp/blob/master/png/extensibleRecordType.png)
-<br>&nbsp;<sub>**&bigtriangleup; Extended dialect only**</sub>
+<br>&nbsp;<sup>**&bigtriangleup; Extended dialect only**</sup>
 
 #### baseType ####
 ![Base Type](https://github.com/m2sf/m2sharp/blob/master/png/baseType.png)
-<br>&nbsp;<sub>**&bigtriangleup; Extended dialect only**</sub>
+<br>&nbsp;<sup>**&bigtriangleup; Extended dialect only**</sup>
 
 #### fieldListSequence ####
 ![Field List Sequence](https://github.com/m2sf/m2sharp/blob/master/png/fieldListSequence.png)
@@ -128,19 +128,19 @@
 
 #### simpleFormalType (PIM) ####
 ![Case Labels](https://github.com/m2sf/m2sharp/blob/master/png/simpleFormalTypePIM.png)
-<br>&nbsp;<sub>**&bigtriangleup; PIM dialects only**</sub>
+<br>&nbsp;<sup>**&bigtriangleup; PIM dialects only**</sup>
 
 #### simpleFormalType (Extended) ####
 ![Case Labels](https://github.com/m2sf/m2sharp/blob/master/png/simpleFormalType.png)
-<br>&nbsp;<sub>**&bigtriangleup; Extended dialect only**</sub>
+<br>&nbsp;<sup>**&bigtriangleup; Extended dialect only**</sup>
 
 #### attributedFormalType (PIM) ####
 ![Attributed Formal Type](https://github.com/m2sf/m2sharp/blob/master/png/attributedFormalTypePIM.png)
-<br>&nbsp;<sub>**&bigtriangleup; PIM dialects only**</sub>
+<br>&nbsp;<sup>**&bigtriangleup; PIM dialects only**</sup>
 
 #### attributedFormalType (Extended) ####
 ![Attributed Formal Type](https://github.com/m2sf/m2sharp/blob/master/png/attributedFormalType.png)
-<br>&nbsp;<sub>**&bigtriangleup; Extended dialect only**</sub>
+<br>&nbsp;<sup>**&bigtriangleup; Extended dialect only**</sup>
 
 #### procedureHeader ####
 ![Procedure Header](https://github.com/m2sf/m2sharp/blob/master/png/procedureHeader.png)
@@ -156,11 +156,11 @@
 
 #### attribFormalParams (PIM) ####
 ![Attributed Formal Parameters](https://github.com/m2sf/m2sharp/blob/master/png/attribFormalParamsPIM.png)
-<br>&nbsp;<sub>**&bigtriangleup; PIM dialects only**</sub>
+<br>&nbsp;<sup>**&bigtriangleup; PIM dialects only**</sup>
 
 #### attribFormalParams (Extended) ####
 ![Attributed Formal Parameters](https://github.com/m2sf/m2sharp/blob/master/png/attribFormalParams.png)
-<br>&nbsp;<sub>**&bigtriangleup; Extended dialect only**</sub>
+<br>&nbsp;<sup>**&bigtriangleup; Extended dialect only**</sup>
 
 #### implementationModule ####
 ![Implementation Module](https://github.com/m2sf/m2sharp/blob/master/png/implementationModule.png)
@@ -170,38 +170,38 @@
 
 #### modulePriority ####
 ![Module Priority](https://github.com/m2sf/m2sharp/blob/master/png/modulePriority.png)
-<br>&nbsp;<sub>**&bigtriangleup; PIM dialects only**</sub>
+<br>&nbsp;<sup>**&bigtriangleup; PIM dialects only**</sup>
 
 #### block ####
 ![Block](https://github.com/m2sf/m2sharp/blob/master/png/block.png)
 
 #### declaration (PIM) ####
 ![Declaration](https://github.com/m2sf/m2sharp/blob/master/png/declarationPIM.png)
-<br>&nbsp;<sub>**&bigtriangleup; PIM dialects only**</sub>
+<br>&nbsp;<sup>**&bigtriangleup; PIM dialects only**</sup>
 
 #### declaration (Extended) ####
 ![Declaration](https://github.com/m2sf/m2sharp/blob/master/png/declaration.png)
-<br>&nbsp;<sub>**&bigtriangleup; Extended dialect only**</sub>
+<br>&nbsp;<sup>**&bigtriangleup; Extended dialect only**</sup>
 
 #### typeDeclaration (PIM) ####
 ![Type Declaration](https://github.com/m2sf/m2sharp/blob/master/png/typeDeclarationPIM.png)
-<br>&nbsp;<sub>**&bigtriangleup; PIM dialects only**</sub>
+<br>&nbsp;<sup>**&bigtriangleup; PIM dialects only**</sup>
 
 #### typeDeclaration (Extended) ####
 ![Type Declaration](https://github.com/m2sf/m2sharp/blob/master/png/typeDeclaration.png)
-<br>&nbsp;<sub>**&bigtriangleup; Extended dialect only**</sub>
+<br>&nbsp;<sup>**&bigtriangleup; Extended dialect only**</sup>
 
 #### varSizeRecordType ####
 ![Variable Size Record Type](https://github.com/m2sf/m2sharp/blob/master/png/varSizeRecordType.png)
-<br>&nbsp;<sub>**&bigtriangleup; Extended dialect only**</sub>
+<br>&nbsp;<sup>**&bigtriangleup; Extended dialect only**</sup>
 
 #### indeterminateField ####
 ![Indeterminate Field](https://github.com/m2sf/m2sharp/blob/master/png/indeterminateField.png)
-<br>&nbsp;<sub>**&bigtriangleup; Extended dialect only**</sub>
+<br>&nbsp;<sup>**&bigtriangleup; Extended dialect only**</sup>
 
 #### sizeFieldIdent ####
 ![Size Field Identifier](https://github.com/m2sf/m2sharp/blob/master/png/sizeFieldIdent.png)
-<br>&nbsp;<sub>**&bigtriangleup; Extended dialect only**</sub>
+<br>&nbsp;<sup>**&bigtriangleup; Extended dialect only**</sup>
 
 #### variableDeclaration ####
 ![Variable Declaration](https://github.com/m2sf/m2sharp/blob/master/png/variableDeclaration.png)
@@ -211,11 +211,11 @@
 
 #### moduleDeclaration ####
 ![Module Declaration](https://github.com/m2sf/m2sharp/blob/master/png/moduleDeclaration.png)
-<br>&nbsp;<sub>**&bigtriangleup; PIM dialects only**</sub>
+<br>&nbsp;<sup>**&bigtriangleup; PIM dialects only**</sup>
 
 #### export ####
 ![Export](https://github.com/m2sf/m2sharp/blob/master/png/export.png)
-<br>&nbsp;<sub>**&bigtriangleup; PIM dialects only**</sub>
+<br>&nbsp;<sup>**&bigtriangleup; PIM dialects only**</sup>
 
 #### statementSequence ####
 ![Statement Sequence](https://github.com/m2sf/m2sharp/blob/master/png/statementSequence.png)
@@ -237,7 +237,7 @@
 
 #### withStatement ####
 ![WITH Statement](https://github.com/m2sf/m2sharp/blob/master/png/withStatement.png)
-<br>&nbsp;<sub>**&bigtriangleup; PIM dialects only**</sub>
+<br>&nbsp;<sup>**&bigtriangleup; PIM dialects only**</sup>
 
 #### ifStatement ####
 ![IF Statement](https://github.com/m2sf/m2sharp/blob/master/png/ifStatement.png)
