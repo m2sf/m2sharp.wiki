@@ -175,11 +175,21 @@
 #### block ####
 ![Block](https://github.com/m2sf/m2sharp/blob/master/png/block.png)
 
-#### declaration ####
-![Declaration](https://github.com/m2sf/m2sharp/blob/master/png/declaration.png)
+#### declaration (PIM) ####
+![Declaration](https://github.com/m2sf/m2sharp/blob/master/png/declarationPIM.png)
+<br>&nbsp;<sub>**&bigtriangleup; PIM dialects only**</sub>
 
-#### typeDeclaration ####
+#### declaration (Extended) ####
+![Declaration](https://github.com/m2sf/m2sharp/blob/master/png/declaration.png)
+<br>&nbsp;<sub>**&bigtriangleup; Extended dialect only**</sub>
+
+#### typeDeclaration (PIM) ####
+![Type Declaration](https://github.com/m2sf/m2sharp/blob/master/png/typeDeclarationPIM.png)
+<br>&nbsp;<sub>**&bigtriangleup; PIM dialects only**</sub>
+
+#### typeDeclaration (Extended) ####
 ![Type Declaration](https://github.com/m2sf/m2sharp/blob/master/png/typeDeclaration.png)
+<br>&nbsp;<sub>**&bigtriangleup; Extended dialect only**</sub>
 
 #### varSizeRecordType ####
 ![Variable Size Record Type](https://github.com/m2sf/m2sharp/blob/master/png/varSizeRecordType.png)
