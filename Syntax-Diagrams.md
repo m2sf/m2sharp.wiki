@@ -259,8 +259,13 @@
 #### boolExpression ####
 ![Boolean Expression](https://github.com/m2sf/m2sharp/blob/master/png/boolExpression.png)
 
-#### caseStatement ####
+#### caseStatement (PIM) ####
+![CASE Statement](https://github.com/m2sf/m2sharp/blob/master/png/caseStatementPIM.png)
+<br>&nbsp;<sup>**&bigtriangleup; PIM dialects only**</sup>
+
+#### caseStatement (Extended) ####
 ![CASE Statement](https://github.com/m2sf/m2sharp/blob/master/png/caseStatement.png)
+<br>&nbsp;<sup>**&bigtriangleup; Extended dialect only**</sup>
 
 #### case ####
 ![Case](https://github.com/m2sf/m2sharp/blob/master/png/case.png)
