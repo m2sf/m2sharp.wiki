@@ -117,7 +117,7 @@
 ![Case Labels](https://github.com/m2sf/m2sharp/blob/master/png/simpleFormalTypePIM.png)
 <br>&nbsp;<sub>**&bigtriangleup; PIM dialects only**</sub>
 
-#### simpleFormalType (Ext) ####
+#### simpleFormalType (Extended) ####
 ![Case Labels](https://github.com/m2sf/m2sharp/blob/master/png/simpleFormalType.png)
 <br>&nbsp;<sub>**&bigtriangleup; Extended dialect only**</sub>
 
@@ -125,7 +125,7 @@
 ![Attributed Formal Type](https://github.com/m2sf/m2sharp/blob/master/png/attributedFormalTypePIM.png)
 <br>&nbsp;<sub>**&bigtriangleup; PIM dialects only**</sub>
 
-#### attributedFormalType (Ext) ####
+#### attributedFormalType (Extended) ####
 ![Attributed Formal Type](https://github.com/m2sf/m2sharp/blob/master/png/attributedFormalType.png)
 <br>&nbsp;<sub>**&bigtriangleup; Extended dialect only**</sub>
 
@@ -145,7 +145,7 @@
 ![Attributed Formal Parameters](https://github.com/m2sf/m2sharp/blob/master/png/attribFormalParamsPIM.png)
 <br>&nbsp;<sub>**&bigtriangleup; PIM dialects only**</sub>
 
-#### attribFormalParams (Ext) ####
+#### attribFormalParams (Extended) ####
 ![Attributed Formal Parameters](https://github.com/m2sf/m2sharp/blob/master/png/attribFormalParams.png)
 <br>&nbsp;<sub>**&bigtriangleup; Extended dialect only**</sub>
 
