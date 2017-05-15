@@ -317,6 +317,7 @@
 
 #### setDiffOp ####
 ![Set Difference Operator](https://github.com/m2sf/m2sharp/blob/master/png/setDiffOp.png)
+<br>&nbsp;<sup>**&bigtriangleup; Extended dialect only**</sup>
 
 #### term ####
 ![Term](https://github.com/m2sf/m2sharp/blob/master/png/term.png)
