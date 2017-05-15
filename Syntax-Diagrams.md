@@ -192,9 +192,6 @@
 #### boolExpression ####
 ![Boolean Expression](https://github.com/m2sf/m2sharp/blob/master/png/boolExpression.png)
 
-#### block ####
-![Block](https://github.com/m2sf/m2sharp/blob/master/png/block.png)
-
 #### caseStatement ####
 ![CASE Statement](https://github.com/m2sf/m2sharp/blob/master/png/caseStatement.png)
 
@@ -215,12 +212,6 @@
 
 #### forLoopVariant ####
 ![FOR Loop Variant](https://github.com/m2sf/m2sharp/blob/master/png/forLoopVariant.png)
-
-#### block ####
-![Block](https://github.com/m2sf/m2sharp/blob/master/png/block.png)
-
-#### block ####
-![Block](https://github.com/m2sf/m2sharp/blob/master/png/block.png)
 
 #### startValue ####
 ![Start Value](https://github.com/m2sf/m2sharp/blob/master/png/startValue.png)
