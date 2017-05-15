@@ -137,14 +137,14 @@
 ![Formal Parameters](https://github.com/m2sf/m2sharp/blob/master/png/formalParams.png)
 
 #### simpleFormalParams ####
-![Simple Formal Parameters](https://github.com/m2sf/m2sharp/blob/master/png/simpleFormalParamsPIM.png)
-<br>&nbsp;<sub>**&bigtriangleup; PIM dialects only**</sub>
-
 ![Simple Formal Parameters](https://github.com/m2sf/m2sharp/blob/master/png/simpleFormalParams.png)
-<br>&nbsp;<sub>**&bigtriangleup; Extended dialect only**</sub>
 
 #### attribFormalParams ####
+![Attributed Formal Parameters](https://github.com/m2sf/m2sharp/blob/master/png/attribFormalParamsPIM.png)
+<br>&nbsp;<sub>**&bigtriangleup; PIM dialects only**</sub>
+
 ![Attributed Formal Parameters](https://github.com/m2sf/m2sharp/blob/master/png/attribFormalParams.png)
+<br>&nbsp;<sub>**&bigtriangleup; Extended dialect only**</sub>
 
 #### implementationModule ####
 ![Implementation Module](https://github.com/m2sf/m2sharp/blob/master/png/implementationModule.png)
