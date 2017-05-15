@@ -39,8 +39,13 @@
 #### constDefinition ####
 ![Constant Definition](https://github.com/m2sf/m2sharp/blob/master/png/constDefinition.png)
 
-#### typeDefinition ####
+#### typeDefinition (PIM) ####
+![Type Definition](https://github.com/m2sf/m2sharp/blob/master/png/typeDefinitionPIM.png)
+<br>&nbsp;<sup>**&bigtriangleup; PIM dialects only**</sup>
+
+#### typeDefinition (Extended) ####
 ![Type Definition](https://github.com/m2sf/m2sharp/blob/master/png/typeDefinition.png)
+<br>&nbsp;<sup>**&bigtriangleup; Extended dialect only**</sup>
 
 #### type ####
 ![Type](https://github.com/m2sf/m2sharp/blob/master/png/type.png)
