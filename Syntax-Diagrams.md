@@ -9,8 +9,13 @@
 #### moduleIdent ####
 ![Module Identifier](https://github.com/m2sf/m2sharp/blob/master/png/moduleIdent.png)
 
-#### import ####
+#### import (PIM) ####
+![Import](https://github.com/m2sf/m2sharp/blob/master/png/importPIM.png)
+<br>&nbsp;<sub>**&bigtriangleup; PIM dialects only**</sub>
+
+#### import (Extended) ####
 ![Import](https://github.com/m2sf/m2sharp/blob/master/png/import.png)
+<br>&nbsp;<sub>**&bigtriangleup; Extended dialect only**</sub>
 
 #### qualifiedImport ####
 ![Qualified Import](https://github.com/m2sf/m2sharp/blob/master/png/qualifiedImport.png)
