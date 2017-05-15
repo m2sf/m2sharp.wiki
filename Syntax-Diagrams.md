@@ -70,6 +70,7 @@
 
 #### baseType ####
 ![Base Type](https://github.com/m2sf/m2sharp/blob/master/png/baseType.png)
+<br>&nbsp;<sub>**&bigtriangleup; Extended dialect only**</sub>
 
 #### fieldListSequence ####
 ![Field List Sequence](https://github.com/m2sf/m2sharp/blob/master/png/fieldListSequence.png)
