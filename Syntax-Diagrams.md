@@ -117,3 +117,11 @@
 #### procedureSignature ####
 ![Procedure Signature](https://github.com/m2sf/m2sharp/blob/master/png/procedureSignature.png)
 
+#### formalParams ####
+![Formal Parameters](https://github.com/m2sf/m2sharp/blob/master/png/formalParams.png)
+
+#### simpleFormalParams ####
+![Simple Formal Parameters](https://github.com/m2sf/m2sharp/blob/master/png/simpleFormalParams.png)
+
+#### attribFormalParams ####
+![Attributed Formal Parameters](https://github.com/m2sf/m2sharp/blob/master/png/attribFormalParams.png)
