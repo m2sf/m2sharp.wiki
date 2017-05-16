@@ -64,9 +64,6 @@ foo := SYSTEM.CAST(FooType, bar); (* in place of FooType(bar) *)
 bar := SYSTEM.CAST(BarType, foo); (* in place of BarType(foo) *)
 ```
 
-### Module Priority ###
-Module priority syntax is recognised but ignored.
-
 ## Language Features of the Extended Dialect ##
 
 ### Omissions ###
@@ -89,8 +86,8 @@ Some changes relative to PIM3 and PIM4 apply:
 * `INC`, `DEC` and `HALT` need to be imported from module `UNSAFE`
 * cardinal types are not subrange types of integer types (same as in PIM3)
 * `ARRAY OF CHAR` values are always terminated by ASCII NUL (same as in PIM4)
-* global variables are always read-only when imported (following a recommendation in PIM)
-* `TSIZE` is a built-in function with return type `LONGCARD`, the result is measured in `OCTET`s
+* global variables are always read-only when imported (recommended by PIM)
+* built-in function `TSIZE` has return type `LONGCARD`, its result is given in octets
 
 ### Extensions ###
 In addition to the basic PIM subset, the extended dialect supports a number of language extensions drawn from Oberon and Modula-2 R10 which are described below.
@@ -109,7 +106,7 @@ CONST ASCII_TAB = CHR(9);
 This feature is disabled by default and may be enabled by compiler option `--lowline-identifiers`. It is primarily intended for use with foreign function interfaces.
 
 #### Prefix Literals ####
-Instead of PIM-style postfix literals, the extended dialect uses C-style prefix literals.
+In place of PIM-style postfix literals, the extended dialect uses C-style prefix literals.
 ```modula-2
 CONST int = 0xFF00; (* whole number *)
 CONST newLine = 0uA; (* character *)
@@ -162,7 +159,7 @@ END PrintList;
 ```
 
 #### Extensible Record Types ####
-Instead of variant record types, the extended dialect provides Oberon-style extensible record types.
+In place of variant record types, the extended dialect provides Oberon-style extensible record types.
 ```modula-2
 TYPE Base = RECORD ( NIL )
   (* compiler inserts hidden type tag *)
@@ -211,9 +208,9 @@ struct buffer_t {
   sometype_t buffer[];
 }
 ```
-However, in C, the compiler does not associate the size field with the buffer array and consequently the array is not bounds checked. It is the responsibility of the C programmer to insert any such checks manually.
+However, in C the compiler does not associate the size field with the buffer array and consequently the array is not bounds checked. It is the responsibility of the C programmer to insert any such checks manually.
 
-By contrast, M2Sharp automatically calculates the size for the buffer at allocation, writes the value into the size field and treats the field as immutable. The buffer array is then automatically bounds checked against the value stored in the size field.
+By contrast, M2Sharp automatically inserts code to calculate the size for the buffer at allocation, write the value into the size field and treat the field as immutable. The buffer array is then automatically bounds checked against the value stored in the size field.
 ```modula-2
 VAR b : Buffer;
 
@@ -230,7 +227,7 @@ b^.size := 0; (* compile time error: attempt to write to an immutable field *)
 
 ### Unified Conversion Function ###
 
-In place of inconsistent and confusingly named conversion functions in PIM, the extended dialect provides a universal conversion function for safe type conversions.
+In place of the inconsistent and confusingly named conversion functions in PIM, the extended dialect provides a universal conversion function for safe type conversions.
 ```modula-2
 i := CONV(INTEGER, r); (* instead of i := TRUNC(r); *)
 r := CONV(REAL, i); (* instead of r := FLOAT(i); *)
@@ -268,7 +265,7 @@ SHL, SHR, BWNOT, BWAND, BWOR, BWXOR;
 
 M2Sharp supports a foreign function interface pragma to declare a Modula-2 definition module as an interface for a foreign implementation module written in C#. The definition module identifier must match the C# library name.
 ```modula-2
-DEFINITION MODULE FooLib (*$FFI="CLR"*);
+DEFINITION MODULE FooLib <*$FFI="CLR"*>;
 (* Modula-2 interface for C# library *)
 
 PROCEDURE foo ( bar : INTEGER );
@@ -280,7 +277,13 @@ PROCEDURE baz ( bam : CARDINAL ) : INTEGER;
 END FooLib.
 ```
 
-## Language Extensions Available in All Dialects ##
+## Implementation Defined Features Common To All Dialects ##
+
+### Module Priority ###
+PIM module priority syntax is recognised in all dialect modes but always ignored.
+
+### Size of Type WORD ###
+The size of built-in type WORD is implementation defined. In M2Sharp it is defined as one octet.
 
 ### Disabling Sections of Source Code ###
 M2Sharp supports special non-nesting tags `?<` and `>?` to temporarily and safely disable arbitrary sections of source code. The tags must always be used at the first column of a line. The compiler emits a warning for each disabled code section.
