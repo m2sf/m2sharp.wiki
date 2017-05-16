@@ -155,3 +155,72 @@ BEGIN
 END bam;
 ```
 In the above example, the `CASE` statement is used to test the actual type of a record of an extensible type. The hidden type tag field of the record is used to determine its actual type at runtime. Only those fields that are present in the actual type are accessible. Addressing such fields outside of the appropriate case branch in a `CASE` statement raises a compile time error. This facility obsoletes Oberon type guard syntax.
+
+### Variable Size Record Types ###
+The extended dialect supports a type safe and bounds checked variant of C99-style variable length array members.
+```modula-2
+TYPE Buffer = VAR RECORD
+  size : CARDINAL (* immutable after allocation *)
+  (* other field declarations may appear here *)
+IN (* indeterminate field *)
+  buffer : ARRAY size OF SomeType (* size set at allocation *)
+END;```
+The example above is equivalent to the following C99 declaration:
+```c
+struct buffer_t {
+  unsigned size;
+  sometype_t buffer[];
+}
+```
+However, in C, the compiler does not associate the size field with the buffer array and consequently the array is not bounds checked. It is the responsibility of the C programmer to insert any such checks manually.
+
+By contrast, M2Sharp automatically calculates the size for the buffer at allocation, writes the value into the size field and treats the field as immutable. The buffer array is then automatically bounds checked against the value stored in the size field.
+```modula-2
+VAR b : Buffer;
+
+NEW(b, 100); (* allocate buffer of size 100 *)
+
+WriteCard(b^.size); (* prints 100 *)
+
+FOR i := 0 TO b^.size - 1 DO
+  b^.buffer[i] := someValue
+END;
+
+b^.size := 0; (* compile time error: attempt to write to an immutable field *)
+```
+
+### Unified Conversion Function ###
+
+In place of inconsistent and confusingly named conversion functions in PIM, the extended dialect provides a universal conversion function for safe type conversions.
+```modula-2
+i := CONV(INTEGER, r); (* instead of i := TRUNC(r); *)
+r := CONV(REAL, i); (* instead of r := FLOAT(i); *)
+```
+
+### Explicit Cast Function ###
+
+In place of PIM cast syntax, the extended dialect provides a `CAST` function which may be imported from module UNSAFE.
+```modula-2
+IMPORT UNSAFE;
+
+foo := UNSAFE.CAST(FooType, bar);
+bar := UNSAFE.CAST(BarType, foo);
+```
+
+### Additional Built-in Types ###
+The extended dialect supports the following additional built-in types:
+```modula-2
+OCTET, SHORTINT, SHORTCARD, LONGCARD;
+```
+Further, module `UNSAFE` provides type `BYTE` and constant `BytesPerWord`.
+
+### Additional Built-in Functions ###
+
+The extended dialect supports the following additional built-in functions:
+```modula-2
+LENGTH, PRED, SUCC, MAXORD;
+```
+Further, module `UNSAFE` provides the following bit manipulation primitives:
+```modula-2
+SHL, SHR, BWNOT, BWAND, BWOR, BWXOR;
+```
