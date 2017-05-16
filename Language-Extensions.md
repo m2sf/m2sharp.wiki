@@ -123,6 +123,14 @@ CONST newLine = "This is the end of the line\n";
 ```
 This feature may be disabled by compiler option `--no-escape-tab-and-newline`.
 
+#### Increment and Decrement Statements ####
+The extended dialect supports C-style postfix increment and decrement statements.
+```modula-2
+index++;
+counter--;
+```
+Unlike C, the notation is only permitted in statements, not in expressions. 
+
 #### CONST Parameters ####
 The extended dialect supports the `CONST` attribute in formal types and formal parameters. Parameters marked with the `CONST` attribute are immutable within the procedure or function.
 ```modula-2
@@ -131,15 +139,26 @@ PROCEDURE WriteString ( CONST s : ARRAY OF CHAR );
 ```
 
 #### Variadic Parameters ####
-The extended dialect supports the `ARGLIST` attribute in formal types and formal parameters. Parameters marked with the `CONST` attribute may be passed a variable number of arguments.
+The extended dialect supports the `ARGLIST` attribute in formal types and formal parameters. Parameters marked with the `ARGLIST ` attribute may be passed a variable number of arguments.
 ```modula-2
-PROCEDURE newVector ( items : ARGLIST OF REAL ) : Vector;
+PROCEDURE newVector ( values : ARGLIST OF REAL ) : Vector;
 
 VAR v1, v2, v3 : Vector;
 
 v1 := newVector(1.2, 3.4); (* two arguments *)
 v2 := newVector(1.2, 3.4, 5.6); (* three arguments *)
 v3 := newVector(1.2, 3.4, 5.6, 7.8); (* four arguments *)
+```
+Within the procedure or function, the argument count may be obtained using built-in function `COUNT` and the arguments are addressable using array subscript notation.
+```modula-2
+PROCEDURE PrintList ( values : ARGLIST OF REAL );
+VAR index : CARDINAL;
+BEGIN
+  FOR index := 0 TO COUNT(values)-1 DO
+    WriteReal(values[index]);
+    WriteLn
+  END
+END PrintList;
 ```
 
 #### Extensible Record Types ####
@@ -238,7 +257,7 @@ Further, module `UNSAFE` provides type `BYTE` and constant `BytesPerWord`.
 
 The extended dialect supports the following additional built-in functions:
 ```modula-2
-LENGTH, PRED, SUCC, MAXORD;
+COUNT, LENGTH, PRED, SUCC, MAXORD;
 ```
 Further, module `UNSAFE` provides the following bit manipulation primitives:
 ```modula-2
