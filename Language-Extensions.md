@@ -101,12 +101,12 @@ In addition to block comments, the extended dialect supports Fortran-style line 
 ! this is a line comment, terminating and the end-of-line
 ```
 
-### Lowline Character in Identifiers ###
+#### Lowline Character in Identifiers ####
 The extended dialect supports the use of the lowline `_` in identifiers.
 ```modula-2
 CONST ASCII_TAB = CHR(9);
 ```
-This feature is disabled by default and may be enabled by compiler option `--lowline-identifiers`. It is intended for use with foreign function interfaces.
+This feature is disabled by default and may be enabled by compiler option `--lowline-identifiers`. It is primarily intended for use with foreign function interfaces.
 
 #### Prefix Literals ####
 Instead of PIM-style postfix literals, the extended dialect uses C-style prefix literals.
@@ -124,10 +124,22 @@ CONST newLine = "This is the end of the line\n";
 This feature may be disabled by compiler option `--no-escape-tab-and-newline`.
 
 #### CONST Parameters ####
-The extended dialect supports the `CONST` attribute in formal types and formal parameters.
+The extended dialect supports the `CONST` attribute in formal types and formal parameters. Parameters marked with the `CONST` attribute are immutable within the procedure or function.
 ```modula-2
 TYPE P = PROCEDURE ( CONST ARRAY OF CHAR );
 PROCEDURE WriteString ( CONST s : ARRAY OF CHAR );
+```
+
+#### Variadic Parameters ####
+The extended dialect supports the `ARGLIST` attribute in formal types and formal parameters. Parameters marked with the `CONST` attribute may be passed a variable number of arguments.
+```modula-2
+PROCEDURE newVector ( items : ARGLIST OF REAL ) : Vector;
+
+VAR v1, v2, v3 : Vector;
+
+v1 := newVector(1.2, 3.4); (* two arguments *)
+v2 := newVector(1.2, 3.4, 5.6); (* three arguments *)
+v3 := newVector(1.2, 3.4, 5.6, 7.8); (* four arguments *)
 ```
 
 #### Extensible Record Types ####
