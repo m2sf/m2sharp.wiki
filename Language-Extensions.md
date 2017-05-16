@@ -55,7 +55,7 @@ CONST foo = 255; (* in place of 377B *)
 ```
 
 ### Cast Syntax ###
-In place of PIM cast syntax, the PIM dialect modes provide a CAST function which may be imported from module SYSTEM.
+In place of PIM cast syntax, the PIM dialect modes provide a `CAST` function which may be imported from module `SYSTEM`.
 
 ```modula-2
 IMPORT SYSTEM;
@@ -179,7 +179,7 @@ TYPE ExtBaz = RECORD ( ExtBar )
   baz : Baz
 END;
 ```
-In the above example, type ExtBar is declared to be an extension of type Base and type ExtBaz is declared to be an extension of type ExtBar. An extension type inherits all the fields from its base type, including the hidden type tag field.
+In the above example, type `ExtBar` is declared to be an extension of type `Base` and type `ExtBaz` is declared to be an extension of type `ExtBar`. An extension type inherits all the fields from its base type, including the hidden type tag field.
 ```modula-2
 PROCEDURE bam ( x : Base );
 BEGIN
@@ -227,7 +227,7 @@ b^.size := 0; (* compile time error: attempt to write to an immutable field *)
 
 ### Unified Conversion Function ###
 
-In place of the inconsistent and confusingly named conversion functions in PIM, the extended dialect provides a universal conversion function for safe type conversions.
+In place of the inconsistent and confusingly named conversion functions in PIM, the extended dialect provides universal conversion function `CONV` for safe type conversions.
 ```modula-2
 i := CONV(INTEGER, r); (* instead of i := TRUNC(r); *)
 r := CONV(REAL, i); (* instead of r := FLOAT(i); *)
@@ -235,7 +235,7 @@ r := CONV(REAL, i); (* instead of r := FLOAT(i); *)
 
 ### Explicit Cast Function ###
 
-In place of PIM cast syntax, the extended dialect provides a `CAST` function which may be imported from module UNSAFE.
+In place of PIM cast syntax, the extended dialect provides a `CAST` function which may be imported from module `UNSAFE`.
 ```modula-2
 IMPORT UNSAFE;
 
@@ -283,7 +283,7 @@ END FooLib.
 PIM module priority syntax is recognised in all dialect modes but always ignored.
 
 ### Size of Type WORD ###
-The size of built-in type WORD is implementation defined. In M2Sharp it is defined as one octet.
+The size of built-in type `WORD` is implementation defined. In M2Sharp it is defined as one octet.
 
 ### Disabling Sections of Source Code ###
 M2Sharp supports special non-nesting tags `?<` and `>?` to temporarily and safely disable arbitrary sections of source code. The tags must always be used at the first column of a line. The compiler emits a warning for each disabled code section.
