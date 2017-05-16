@@ -3,7 +3,7 @@ Welcome to the Wiki of the M2Sharp Modula-2 Compiler & Translator Project
 
 ### Objective ###
 
-The objective of this project is to develop a highly portable, reliable, readable and maintainable multi-dialect Modula-2 to C# translator and via-C# compiler that is 100% feature compatible with the M2C and M2J translators/compilers.
+The objective of this project is to develop a highly portable, reliable, readable and maintainable multi-dialect Modula-2 to C# translator and via-C# compiler that is feature compatible with the M2C and [M2J](https://github.com/m2sf/m2j) translators/compilers.
 
 ### Purpose ###
 
@@ -14,15 +14,15 @@ The purpose of the M2Sharp compiler is to provide a means:
 
 ### Dialects ###
 
-The M2Sharp compiler shall support the classic Modula-2 language described in the third and fourth editions of "Programming in Modula-2" (Wirth, 1983-1985) and selected features of the revised Modula-2 language described in "Modula-2 Revision 2010" (Kowarsch and Sutcliffe, 2010-2015). For details, see section M2Sharp Language Extensions further below. The ISO Modula-2 dialect will **not** be supported.
-
-Details on dialect options and language extensions are here.
+The M2Sharp compiler shall support the classic Modula-2 language described in the third and fourth editions of "Programming in Modula-2" (Wirth, 1983-1985) and selected features of the revised Modula-2 language described in "Modula-2 Revision 2010" (Kowarsch and Sutcliffe, 2010-2015). For details, see section [Dialects & Language](https://github.com/m2sf/m2sharp/wiki/Dialects-&-Language). The ISO Modula-2 dialect will **not** be supported.
 
 ### Grammar ###
 
 The grammar of the compiler is in the project repository
 
 https://github.com/m2sf/m2sharp/blob/master/m2sharp-grammar.gll
+
+For a graphical representation of the grammar, see section [Syntax Diagrams](https://github.com/m2sf/m2sharp/wiki/Syntax-Diagrams).
 
 ### License ###
 
