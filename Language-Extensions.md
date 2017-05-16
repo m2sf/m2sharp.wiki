@@ -122,3 +122,36 @@ The extended dialect supports the `CONST` attribute in formal types and formal p
 TYPE P = PROCEDURE ( CONST ARRAY OF CHAR );
 PROCEDURE WriteString ( CONST s : ARRAY OF CHAR );
 ```
+
+#### Extensible Record Types ####
+Instead of variant record types, the extended dialect provides Oberon-style extensible record types.
+```modula-2
+TYPE Base = RECORD ( NIL )
+  (* compiler inserts hidden type tag *)
+  foo : Foo
+END;
+```
+In the above example, `NIL` is specified as the base type of the new record type. This tells the compiler that this type is intended as a base type to be extended in other declarations. As a result, the compiler inserts a hidden type tag field into its field list. By contrast, a record type declaration without a base type parameter will not receive a hidden type tag field and will not be extensible.
+
+```modula-2
+TYPE ExtBar = RECORD ( Base )
+  (* inherits foo from Base *)
+  bar : Bar
+END;
+
+TYPE ExtBaz = RECORD ( ExtBar )
+  (* inherits foo and bar from ExtBar *)
+  baz : Baz
+END;
+```
+In the above example, type ExtBar is declared to be an extension of type Base and type ExtBaz is declared to be an extension of type ExtBar. An extension type inherits all the fields from its base type, including the hidden type tag field.
+```modula-2
+PROCEDURE bam ( x : Base );
+BEGIN
+  CASE x OF (* type: *)
+  | ExtBar : x.bar := BarValue
+  | ExtBaz : x.bar := BarValue; x.baz := BazValue
+  END
+END bam;
+```
+In the above example, the `CASE` statement is used to test the actual type of a record of an extensible type. The hidden type tag field of the record is used to determine its actual type at runtime. Only those fields that are present in the actual type are accessible. Addressing such fields outside of the appropriate case branch in a `CASE` statement raises a compile time error. This facility obsoletes Oberon type guard syntax.
