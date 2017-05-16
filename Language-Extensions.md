@@ -101,6 +101,13 @@ In addition to block comments, the extended dialect supports Fortran-style line 
 ! this is a line comment, terminating and the end-of-line
 ```
 
+### Lowline Character in Identifiers ###
+The extended dialect supports the use of the lowline `_` in identifiers.
+```modula-2
+CONST ASCII_TAB = CHR(9);
+```
+This feature is disabled by default and may be enabled by compiler option `--lowline-identifiers`. It is intended for use with foreign function interfaces.
+
 #### Prefix Literals ####
 Instead of PIM-style postfix literals, the extended dialect uses C-style prefix literals.
 ```modula-2
@@ -164,7 +171,8 @@ TYPE Buffer = VAR RECORD
   (* other field declarations may appear here *)
 IN (* indeterminate field *)
   buffer : ARRAY size OF SomeType (* size set at allocation *)
-END;```
+END;
+```
 The example above is equivalent to the following C99 declaration:
 ```c
 struct buffer_t {
@@ -224,3 +232,36 @@ Further, module `UNSAFE` provides the following bit manipulation primitives:
 ```modula-2
 SHL, SHR, BWNOT, BWAND, BWOR, BWXOR;
 ```
+
+### Foreign Function Interface Pragma ###
+
+M2Sharp supports a foreign function interface pragma to declare a Modula-2 definition module as an interface for a foreign implementation module written in C#. The definition module identifier must match the C# library name.
+```modula-2
+DEFINITION MODULE FooLib (*$FFI="CLR"*);
+(* Modula-2 interface for C# library *)
+
+PROCEDURE foo ( bar : INTEGER );
+(* => public void foo (int bar); *)
+
+PROCEDURE baz ( bam : CARDINAL ) : INTEGER;
+(* => public int baz (uint bam); *)
+...
+END FooLib.
+```
+
+## Language Extensions Available in All Dialects ##
+
+### Disabling Sections of Source Code ###
+M2Sharp supports special non-nesting tags `?<` and `>?` to temporarily and safely disable arbitrary sections of source code. The tags must always be used at the first column of a line. The compiler emits a warning for each disabled code section.
+```modula-2
+MODULE Foo;
+?<
+CONST delimiter = '*)';
+>?
+BEGIN
+...
+END Foo.
+```
+Please note that these tags are debugging aids. They should be removed again before the code is committed to a repository or published or shipped. They should not be used for commenting either. Hence the warnings.
+
++++
