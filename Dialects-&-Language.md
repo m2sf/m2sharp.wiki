@@ -69,7 +69,7 @@ bar := SYSTEM.CAST(BarType, foo); (* in place of BarType(foo) *)
 ### Omissions ###
 Outdated and unsafe PIM language features are omitted in the extended dialect:
 * no synonyms
-* no postfix literals
+* no suffix literals
 * no octal literals
 * no unqualified import
 * no implicit cast
@@ -118,7 +118,6 @@ The extended dialect supports C-style `\t` and `\n` escaped character codes with
 CONST header = "Foo\tBar\tBaz";
 CONST newLine = "This is the end of the line\n";
 ```
-This feature may be disabled by compiler option `--no-escape-tab-and-newline`.
 
 #### Increment and Decrement Statements ####
 The extended dialect supports C-style postfix increment and decrement statements.
