@@ -175,7 +175,6 @@
 
 #### modulePriority ####
 ![Module Priority](https://github.com/m2sf/m2sharp/blob/master/png/modulePriority.png)
-<br>&nbsp;<sup>**&bigtriangleup; PIM dialects only**</sup>
 
 #### block ####
 ![Block](https://github.com/m2sf/m2sharp/blob/master/png/block.png)
