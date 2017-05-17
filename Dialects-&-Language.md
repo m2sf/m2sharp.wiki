@@ -5,17 +5,17 @@ M2Sharp supports the following Modula-2 dialects:
 * following Wirth's 4th Edition (PIM4)
 * a PIM subset with language extensions (Ext)
 
-### Selecting PIM3 Mode ###
+#### Selecting PIM3 Mode ####
 To select the PIM3 dialect, use ...
 
     m2sharp --pim3 sourcefile
 
-### Selecting PIM4 Mode ###
+#### Selecting PIM4 Mode ####
 To select the PIM4 dialect, use ...
 
     m2sharp --pim4 sourcefile
 
-### Selecting Extended Mode ###
+#### Selecting Extended Mode ####
 To select the PIM3 dialect, use ...
 
     m2sharp --ext sourcefile
@@ -34,7 +34,7 @@ Any of these features may be individually enabled using [compiler options](https
     m2sharp --pim3 --compliant sourcefile
     m2sharp --pim4 --compliant sourcefile
 
-### Synonyms ###
+#### Synonyms ####
 In place of PIM synonyms `~` and `&`, reserved words `NOT` and `AND` should be used.
 ```modula-2
 foo := NOT bar; (* in place of ~ *)
@@ -44,7 +44,8 @@ In place of PIM synonym `<>`, symbol `#` should be used.
 ```modula-2
 foo := bar # baz; (* in place of <> *)
 ```
-### Octal Literals ###
+
+#### Octal Literals ####
 In place of octal character code literals, the built-in `CHR` function should be used.
 ```modula-2
 CONST newLine = CHR(10); (* in place of 12C *)
@@ -54,7 +55,7 @@ In place of octal number literals, decimal number literals should be used.
 CONST foo = 255; (* in place of 377B *)
 ```
 
-### Cast Syntax ###
+#### Cast Syntax ####
 In place of PIM cast syntax, the PIM dialect modes provide a `CAST` function which may be imported from module `SYSTEM`.
 
 ```modula-2
@@ -64,7 +65,7 @@ foo := SYSTEM.CAST(FooType, bar); (* in place of FooType(bar) *)
 bar := SYSTEM.CAST(BarType, foo); (* in place of BarType(foo) *)
 ```
 
-### Module Priority ###
+#### Module Priority ####
 Module priority syntax is recognised but always ignored.
 
 ## Language Features of the Extended Dialect ##
