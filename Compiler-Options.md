@@ -1,8 +1,8 @@
 ### Command Format ###
-    m2j information
+    m2sharp information
 or
 
-    m2j [dialects] [products] [capabilities] sourcefile [diagnostics]
+    m2sharp [dialects] [products] [capabilities] sourcefile [diagnostics]
 
 ### Information Options ###
     --help, -h
