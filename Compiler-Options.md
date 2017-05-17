@@ -1,5 +1,5 @@
 ### Command Format ###
-    m2j informationOptions
+    m2j information
 or
 
     m2j [dialects] [products] [capabilities] sourcefile [diagnostics]
