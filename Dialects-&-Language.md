@@ -266,10 +266,10 @@ SHL, SHR, BWNOT, BWAND, BWOR, BWXOR;
 ```
 
 #### Foreign Function Interface Pragmas ####
-M2Sharp supports foreign function interface pragmas `FFI` to declare a Modula-2 definition module as an interface for a foreign implementation module written in Java and `FFIDENT` to map a Modula-2 identifier to a C# identifier.
+M2Sharp supports foreign function interface pragmas `FFI` to declare a Modula-2 definition module as an interface for a foreign implementation module written in C# and `FFIDENT` to map a Modula-2 identifier to a C# identifier.
 ```modula-2
 (* Modula-2 interface for C# library com.jurassic.flintstones *)
-DEFINITION MODULE Flintstones <*FFI="JVM"*>
+DEFINITION MODULE Flintstones <*FFI="CLR"*>
   <*FFIDENT="com.jurassic.flintstones"*>;
 
 PROCEDURE Fred ( foo : INTEGER ) <*FFIDENT="fred"*>;
