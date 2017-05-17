@@ -64,6 +64,9 @@ foo := SYSTEM.CAST(FooType, bar); (* in place of FooType(bar) *)
 bar := SYSTEM.CAST(BarType, foo); (* in place of BarType(foo) *)
 ```
 
+### Module Priority ###
+Module priority syntax is recognised but always ignored.
+
 ## Language Features of the Extended Dialect ##
 
 ### Omissions ###
@@ -74,6 +77,7 @@ Outdated and unsafe PIM language features are omitted in the extended dialect:
 * no unqualified import
 * no implicit cast
 * no variant records
+* no module priority
 * no local modules
 * no WITH statement
 
@@ -260,31 +264,26 @@ Further, module `UNSAFE` provides the following bit manipulation primitives:
 SHL, SHR, BWNOT, BWAND, BWOR, BWXOR;
 ```
 
-### Foreign Function Interface Pragma ###
-
-M2Sharp supports a foreign function interface pragma to declare a Modula-2 definition module as an interface for a foreign implementation module written in C#. The definition module identifier must match the C# library name.
+### Foreign Function Interface Pragmas ###
+M2Sharp supports foreign function interface pragmas `FFI` to declare a Modula-2 definition module as an interface for a foreign implementation module written in Java and `FFIDENT` to map a Modula-2 identifier to a C# identifier.
 ```modula-2
-DEFINITION MODULE FooLib <*$FFI="CLR"*>;
-(* Modula-2 interface for C# library *)
+(* Modula-2 interface for C# library com.jurassic.flintstones *)
+DEFINITION MODULE Flintstones <*FFI="JVM"*>
+  <*FFIDENT="com.jurassic.flintstones"*>;
 
-PROCEDURE foo ( bar : INTEGER );
-(* => public void foo (int bar); *)
+PROCEDURE Fred ( foo : INTEGER ) <*FFIDENT="fred"*>;
+(* => public void fred (int foo); *)
 
-PROCEDURE baz ( bam : CARDINAL ) : INTEGER;
-(* => public int baz (uint bam); *)
+PROCEDURE wilma ( bar : CARDINAL ) : INTEGER;
+(* => public int wilma (uint bar); *)
 ...
-END FooLib.
+END Flintstones.
 ```
 
 ## Implementation Defined Features Common To All Dialects ##
 
-### Module Priority ###
-PIM module priority syntax is recognised in all dialect modes but always ignored.
-
-### Size of Type WORD ###
-The size of built-in type `WORD` is implementation defined. In M2Sharp it is defined as one octet.
-
 ### Disabling Sections of Source Code ###
+
 M2Sharp supports special non-nesting tags `?<` and `>?` to temporarily and safely disable arbitrary sections of source code. The tags must always be used at the first column of a line. The compiler emits a warning for each disabled code section.
 ```modula-2
 MODULE Foo;
@@ -296,5 +295,19 @@ BEGIN
 END Foo.
 ```
 Please note that these tags are debugging aids. They should be removed again before the code is committed to a repository or published or shipped. They should not be used for commenting either. Hence the warnings.
+
+### Size of Type WORD ###
+
+The size of built-in type `WORD` is implementation defined. In M2Sharp it is defined as one octet.
+
+### Source File Types ###
+
+The compiler recognises source files according to their file types.
+
+Source File            | File Types
+-----------------------|------------------
+Definition modules     | `.def` or `.DEF`
+Implementation modules | `.mod` or `.MOD`
+Program modules        | `.mod` or `.MOD`
 
 +++
