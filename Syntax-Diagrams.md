@@ -150,6 +150,9 @@
 ![Attributed Formal Type](https://github.com/m2sf/m2sharp/blob/master/png/attributedFormalType.png)
 <br>&nbsp;<sup>**&bigtriangleup; Extended dialect only**</sup>
 
+#### returnedType ####
+![Returned Type](https://github.com/m2sf/m2sharp/blob/master/png/returnedType.png)
+
 #### procedureHeader ####
 ![Procedure Header](https://github.com/m2sf/m2sharp/blob/master/png/procedureHeader.png)
 
