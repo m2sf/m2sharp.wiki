@@ -194,7 +194,7 @@ END bam;
 ```
 In the above example, the `CASE` statement is used to test the actual type of a record of an extensible type. The hidden type tag field of the record is used to determine its actual type at runtime. Only those fields that are present in the actual type are accessible. Addressing such fields outside of the appropriate case branch in a `CASE` statement raises a compile time error. This facility obsoletes Oberon type guard syntax.
 
-### Variable Size Record Types ###
+#### Variable Size Record Types ####
 The extended dialect supports a type safe and bounds checked variant of C99-style variable length array members.
 ```modula-2
 TYPE Buffer = VAR RECORD
@@ -228,7 +228,7 @@ END;
 b^.size := 0; (* compile time error: attempt to write to an immutable field *)
 ```
 
-### Unified Conversion Function ###
+#### Unified Conversion Function ####
 
 In place of the inconsistent and confusingly named conversion functions in PIM, the extended dialect provides universal conversion function `CONV` for safe type conversions.
 ```modula-2
@@ -236,7 +236,7 @@ i := CONV(INTEGER, r); (* instead of i := TRUNC(r); *)
 r := CONV(REAL, i); (* instead of r := FLOAT(i); *)
 ```
 
-### Explicit Cast Function ###
+#### Explicit Cast Function ####
 
 In place of PIM cast syntax, the extended dialect provides a `CAST` function which may be imported from module `UNSAFE`.
 ```modula-2
@@ -246,14 +246,14 @@ foo := UNSAFE.CAST(FooType, bar);
 bar := UNSAFE.CAST(BarType, foo);
 ```
 
-### Additional Built-in Types ###
+#### Additional Built-in Types ####
 The extended dialect supports the following additional built-in types:
 ```modula-2
 OCTET, SHORTINT, SHORTCARD, LONGCARD;
 ```
 Further, module `UNSAFE` provides type `BYTE` and constant `BytesPerWord`.
 
-### Additional Built-in Functions ###
+#### Additional Built-in Functions ####
 
 The extended dialect supports the following additional built-in functions:
 ```modula-2
@@ -264,7 +264,7 @@ Further, module `UNSAFE` provides the following bit manipulation primitives:
 SHL, SHR, BWNOT, BWAND, BWOR, BWXOR;
 ```
 
-### Foreign Function Interface Pragmas ###
+#### Foreign Function Interface Pragmas ####
 M2Sharp supports foreign function interface pragmas `FFI` to declare a Modula-2 definition module as an interface for a foreign implementation module written in Java and `FFIDENT` to map a Modula-2 identifier to a C# identifier.
 ```modula-2
 (* Modula-2 interface for C# library com.jurassic.flintstones *)
@@ -282,7 +282,7 @@ END Flintstones.
 
 ## Implementation Defined Features Common To All Dialects ##
 
-### Disabling Sections of Source Code ###
+#### Disabling Sections of Source Code ####
 
 M2Sharp supports special non-nesting tags `?<` and `>?` to temporarily and safely disable arbitrary sections of source code. The tags must always be used at the first column of a line. The compiler emits a warning for each disabled code section.
 ```modula-2
@@ -296,11 +296,11 @@ END Foo.
 ```
 Please note that these tags are debugging aids. They should be removed again before the code is committed to a repository or published or shipped. They should not be used for commenting either. Hence the warnings.
 
-### Size of Type WORD ###
+#### Size of Type WORD ####
 
 The size of built-in type `WORD` is implementation defined. In M2Sharp it is defined as one octet.
 
-### Source File Types ###
+#### Source File Types ####
 
 The compiler recognises source files according to their file types.
 
