@@ -1,3 +1,9 @@
+### Command Format ###
+    m2j informationOptions
+or
+
+    m2j [dialects] [products] [capabilities] sourcefile [diagnostics]
+
 ### Information Options ###
     --help, -h
     --version, -V
