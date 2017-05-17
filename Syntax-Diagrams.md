@@ -39,6 +39,9 @@
 #### constDefinition ####
 ![Constant Definition](https://github.com/m2sf/m2sharp/blob/master/png/constDefinition.png)
 
+#### constExpression ####
+![Constant Expression](https://github.com/m2sf/m2sharp/blob/master/png/constExpression.png)
+
 #### typeDefinition (PIM) ####
 ![Type Definition](https://github.com/m2sf/m2sharp/blob/master/png/typeDefinitionPIM.png)
 <br>&nbsp;<sup>**&bigtriangleup; PIM dialects only**</sup>
@@ -170,11 +173,17 @@
 #### implementationModule ####
 ![Implementation Module](https://github.com/m2sf/m2sharp/blob/master/png/implementationModule.png)
 
-#### programModule ####
+#### programModule (PIM) ####
+![Program Module](https://github.com/m2sf/m2sharp/blob/master/png/programModulePIM.png)
+<br>&nbsp;<sup>**&bigtriangleup; PIM dialects only**</sup>
+
+#### programModule (Extended) ####
 ![Program Module](https://github.com/m2sf/m2sharp/blob/master/png/programModule.png)
+<br>&nbsp;<sup>**&bigtriangleup; Extended dialect only**</sup>
 
 #### modulePriority ####
 ![Module Priority](https://github.com/m2sf/m2sharp/blob/master/png/modulePriority.png)
+<br>&nbsp;<sup>**&bigtriangleup; PIM dialects only**</sup>
 
 #### block ####
 ![Block](https://github.com/m2sf/m2sharp/blob/master/png/block.png)
