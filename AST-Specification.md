@@ -37,7 +37,7 @@ This form of tree representation is called an S-expression.
 
 The structure of the AST used by M2Sharp is described below in S-expression format.
 
-#### Empty Node ####
+### Empty Node ###
 
 The `EMPTY` node encodes the absence of an optional sub-node.
 
@@ -47,14 +47,14 @@ emptyNode :=
   ;
 ```
 
-#### Root Node ####
+### Root Node ###
 
 The `AST` node encodes the **root** of the syntax tree.
 
-##### Graph #####
+#### Graph ####
 ![root](https://github.com/m2sf/m2sharp/blob/master/png/ast/root.png)
 
-##### S-Expression #####
+#### S-Expression ####
 ```
 astRootNode :=
   '(' AST filename options compilationUnit ')'
@@ -69,14 +69,14 @@ compilationUnit :=
   ;
 ```
 
-#### Definition Module Node ####
+### Definition Module Node ###
 
 The `DEFMOD` node encodes a definition module.
 
-##### Graph #####
+#### Graph ####
 ![defmod](https://github.com/m2sf/m2sharp/blob/master/png/ast/defmod.png)
 
-##### S-Expression #####
+#### S-Expression ####
 ```
 defModuleNode :=
   '(' DEFMOD moduleIdent importList definitionList ')'
@@ -93,7 +93,7 @@ definitionList :=
   ;
 ```
 
-#### Import List Node ####
+### Import List Node ###
 
 The `IMPLIST` node encodes the entirety of import directives in a module.
 
