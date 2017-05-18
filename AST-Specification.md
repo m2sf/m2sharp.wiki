@@ -1,4 +1,4 @@
-## Abstract Syntax Tree ###
+## Abstract Syntax Tree ##
 
 M2Sharp encodes valid Modula-2 input in memory as an abstract syntax tree (AST).
 
@@ -33,7 +33,7 @@ where the actual number of sub-nodes is dependent on the node type.
 
 This form of tree representation is called an S-expression.
 
-### AST Node Reference ###
+## AST Node Reference ##
 
 The structure of the AST used by M2Sharp is described below in S-expression format.
 
