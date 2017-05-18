@@ -50,6 +50,7 @@ emptyNode :=
 #### Root Node ####
 
 The `AST` node encodes the **root** of the syntax tree.
+![Root Node](https://github.com/m2sf/m2sharp/blob/master/png/ast/root.png)
 
 ```
 astRecord :=
