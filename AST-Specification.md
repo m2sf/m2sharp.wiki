@@ -734,7 +734,7 @@ whileStmtNode :=
   ;
 ```
 
-### REPEAT Statement Node ####
+#### REPEAT Statement Node #####
 
 The `REPEAT` node encodes a `REPEAT` statement.
 
