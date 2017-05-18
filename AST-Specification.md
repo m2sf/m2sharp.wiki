@@ -480,23 +480,29 @@ formalParamsNode :=
   ;
 ```
   
-(34) IMPMOD -- Program Or Implementation Module Node
+#### Program Or Implementation Module Node ####
 
+The `IMPMOD` node encodes an implementation module.
+
+```
 impModuleNode :=
   '(' IMPMOD moduleIdent priority importListNode blockNode ')'
   ;
-  
+
 priority :=
   exprNode | emptyNode
   ;
+```
   
-  
-(35) BLOCK -- Block Node
+#### Block Node ####
 
+The `BLOCK` node encodes a block within a module or procedure.
+
+```
 blockNode :=
   '(' BLOCK declarationList body ')'
   ;
-  
+
 declarationList :=
   declarationListNode | emptyNode
   ;
@@ -504,189 +510,249 @@ declarationList :=
 body :=
   statementSeqNode | emptyNode
   ;
+```
   
-  
-(36) DECLLIST -- Declaration List Node
+#### Declaration List Node ####
 
+The `DECLLIST` node encodes one or more declarations within a block.
+
+```
 declarationListNode :=
   '(' DECLLIST declarationNode+ ')'
   ;
-  
+
 declarationNode :=
   constDefNode | typeDeclNode | varDeclNode | procDeclNode | modDeclNode
   ;
-    
-  
-(37) TYPEDECL -- Type Declaration Node
+```
 
+#### Type Declaration Node ####
+
+The `TYPEDECL` node encodes a type declaration.
+
+```
 typeDeclNode :=
   '(' TYPEDECL identNode ( typeNode | vsrTypeNode ) ')'
   ;
-  
-  
-(38) VARDECL -- Variable Declaration Node
+```
 
+#### Variable Declaration Node ####
+
+The `VARDECL` node encodes a variable declaration.
+
+```
 varDeclNode :=
   '(' VARDECL identListNode fieldType ')'
   ;
-  
-  
-(39) PROC -- Procedure Declaration Node
+```
 
+#### Procedure Declaration Node ####
+
+The `PROC` node encodes a procedure declaration.
+
+```
 procDeclNode :=
   '(' PROC procDefNode blockNode ')'
   ;
-  
-  
-(40) MODDECL -- Module Declaration Node
+```
 
+#### Module Declaration Node ####
+
+The `MODDECL` node encodes a local module declaration.
+
+```
 modDeclNode :=
   '(' MODDECL moduleIdent priority importListNode exportList blockNode ')'
   ;
-  
+
 exportList :=
   unqualExportNode | qualExportNode | emptyNode
   ;
-  
-  
-(41) VSREC -- Variable Size Record Type Declaration Node
+```
 
+#### Variable Size Record Type Declaration Node ####
+
+The `VSREC` node encodes a variable size record type declaration.
+
+```
 vsrTypeNode :=
   '(' VSREC fieldListSeqNode varSizeFieldNode ')'
   ;
-  
-  
-(42) VSFIELD -- Variable Size Field Node
+```
 
+#### Variable Size Field Node ####
+
+The `VSFIELD` node encodes the indeterminate field of a variable size record type.
+
+```
 varSizeFieldNode :=
   '(' VSFIELD varSizeField determinantField varSizeFieldType ')'
   ;
-  
+
 varSizeField := IdentNode ;
 
 determinantField := IdentNode ;
 
 varSizeFieldType := qualidentNode ;
+```
 
+#### Unqualified Export Node ####
 
-(43) EXPORT -- Unqualified Export Node
+The `EXPORT` node encodes an unqualified export directive within a local module declaration.
 
+```
 unqualExportNode :=
   '(' EXPORT identListNode ')'
   ;
-  
-  
-(44) QUALEXP -- Qualified Export Node
+```
 
+#### Qualified Export Node ####
+
+The `QUALEXP` node encodes a qualified export directive within a local module declaration.
+
+```
 qualExportNode :=
   '(' QUALEXP identListNode ')'
   ;
-  
-  
-(45) STMTSEQ -- Statement Sequence Node
+```
 
+#### Statement Sequence Node ####
+
+The `STMTSEQ` node encodes a statement sequence.
+
+```
 statementSeqNode :=
   '(' STMTSEQ statementNode+ ')'
   ;
-    
+
 statementNode :=
   assignmentNode | procCallNode | returnStmtNode | withStmtNode | ifStmtNode |
   caseStmtNode | loopStmtNode | whileStmtNode | repeatStmtNode | forStmtNode |
   exitStmtNode
   ;
-  
-  
-(46) ASSIGN -- Assignment Node
+```
 
+#### Assignment Node ####
+
+The `ASSIGN` node encodes an assignment statement.
+
+```
 assignmentNode :=
   '(' ASSIGN designator exprNode ')'
   ;
-  
+
 designator :=
   identNode | qualidentNode | derefNode | designatorNode
   ;
+```
   
-  
-(47) PCALL -- Procedure Call Node
+#### Procedure Call Node ####
 
+The `PCALL` node encodes a procedure call statement.
+
+```
 procCallNode :=
   '( PCALL designator actualParams ')'
   ;
-  
+
 actualParams :=
   actualParamsNode | emptyNode
   ;
-  
-  
-(48) RETURN -- RETURN Statement Node
+```
 
+#### RETURN Statement Node ####
+
+The `RETURN` node encodes a `RETURN` statement.
+
+```
 returnStmtNode :=
   '(' RETURN returnValue ')'
   ;
-  
+
 returnValue :=
   exprNode | emptyNode
   ;
-  
-  
-(49) WITH -- WITH Statement Node
+```
 
+#### WITH Statement Node ####
+
+The `WITH` node encodes a `WITH` statement.
+
+```
 withStmtNode :=
   '(' WITH designator statementSeqNode ')'
   ;
-  
-  
-(50) IF -- IF Statement Node
+```
 
+#### IF Statement Node ####
+
+The `IF` node encodes an `IF` statement.
+
+```
 ifStmtNode :=
   '(' IF exprNode ifBranch elsifSeq elseBranch ')'
   ;
-  
+
 ifBranch := statementSeqNode ;
 
 elsifSeq :=
   elsifSeqNode | emptyNode
   ;
-  
+
 elseBranch :=
   statementSeqNode | emptyNode
   ;
-  
-  
-(51) SWITCH -- CASE Statement Node
+```
 
+#### CASE Statement Node ####
+
+The `SWITCH` statement encodes a `CASE` statement.
+
+```
 caseStmtNode :=
   '(' SWITCH exprNode caseListNode elseBranch ')'
   ;
-  
-  
-(52) LOOP -- LOOP Statement Node
+```
 
+#### LOOP Statement Node ####
+
+The `LOOP` node encodes a `LOOP` statement.
+
+```
 loopStmtNode :=
   '(' LOOP statementSeqNode ')'
   ;
-  
-  
-(53) WHILE -- WHILE Statement Node
+```
 
+#### WHILE Statement Node ####
+
+The `WHILE` node encodes a `WHILE` statement.
+
+```
 whileStmtNode :=
   '(' WHILE exprNode statementSeqNode ')'
   ;
-  
-  
-(54) REPEAT -- REPEAT Statement Node
+```
 
+### REPEAT Statement Node ####
+
+The `REPEAT` node encodes a `REPEAT` statement.
+
+```
 repeatStmtNode :=
   '(' REPEAT statementSeqNode exprNode ')'
   ;
-  
-  
-(55) FORTO -- FOR Statement Node
+```
 
+#### FOR Statement Node ####
+
+The `FORTO` node encodes a `FOR` statement.
+
+```
 forStmtNode :=
   '(' FORTO identNode startValue endValue stepValue statementSeqNode ')'
   ;
-  
+
 startValue : exprNode ;
 
 endValue := expNode ;
@@ -694,91 +760,121 @@ endValue := expNode ;
 stepValue :=
   exprNode | emptyNode
   ;
+```
 
+#### EXIT Statement Node ####
 
-(56) EXIT -- EXIT Statement Node
+The `EXIT` encodes an `EXIT` statement.
 
+```
 exitStmtNode :=
   '(' EXIT ')'
   ;
+```
   
-  
-(57) ARGS -- Actual Parameters Node
+#### Actual Parameters Node ####
 
+The `ARGS` node encodes actual parameters in a procedure or function call.
+
+```
 actualParamsNode :=
   '(' ARGS exprNode+ ')'
   ;
-    
-  
-(58) ELSIFSEQ -- ELSIFSEQ Node
+```
 
+#### ELSIFSEQ Node ####
+
+The `ELSIFSEQ` node encodes an `ELSIF` sequence within an `IF` statement.
+
+```
 elsifSeqNode :=
   '(' ELSIFSEQ elsifNode+ ')'
   ;
-  
-  
-(59) ELSIF -- ELSIF Node
+```
 
+#### ELSIF Node ####
+
+The `ELSIF` node encodes a single `ELSIF` branch within an `IF` statement.
+
+```
 elsifNode :=
   '(' ELSIF exprNode statementSeqNode ')'
   ;
-  
-  
-(60) CASELIST -- CASE List Node
+```
 
+#### CASE List Node ####
+
+The `CASELIST` node encodes a case list within a `CASE` statement.
+
+```
 caseListNode :=
   '(' CASELIST caseBranchNode+ ')'
   ;
-  
-  
-(61) CASE -- CASE Branch Node
+```
 
+#### CASE Branch Node ####
+
+The `CASE` node encodes a case branch within a `CASE` statement.
+
+```
 caseBranchNode :=
   '(' CASE caseLabelListNode statementSeqNode ')'
   ;
-  
-  
-(62) ELEMLIST -- Set Element List Node
+```
 
+#### Set Element List Node ####
+
+The `ELEMLIST` node encodes the element list within a set value.
+
+```
 elementListNode :=
   '(' ELEMLIST element+ ')'
   ;
-  
+
 element :=
   expr | range
   ;
-  
-  
-(63) RANGE -- Expression Range Node
+```
 
+#### Expression Range Node ####
+
+The `RANGE` node encodes a value range.
+
+```
 range :=
   '(' RANGE lowerValue upperValue ')'
   ;
-  
+
 lowerValue := expr ;
 
 upperValue := expr ;
+```
 
+#### Record Field Selector Node ####
 
-(64) FIELD -- Record Field Selector Node
+The `FIELD` node encodes a record field selector.
 
+```
 fieldSelectorNode :=
   '(' FIELD selector ')'
   ;
-  
+
 selector :=
   identNode | qualidentNode | designatorNode
   ;
-  
-  
-(65) INDEX -- Array Index Node
+```
 
+#### Array Index Node ####
+
+The `INDEX` node encodes an array subscript selector.
+
+```
 arrayIndexNode :=
   '(' INDEX subscript+ ')'
   ;
-  
+
 subscript := exprNode ;
-    
+
 exprNode :=
   negNode |  notNode | eqNode | neqNode | ltNode | ltEqNode | gtNode |
   gtEqNode | inNode | plusNode | minusNode | orNode | asteriskNode |
@@ -786,175 +882,238 @@ exprNode :=
   intValNode | realValNode | chrValNode | quotedValNode |
   funcCallNode | setValNode
   ;
-  
-  
-(66) DESIG -- Designator Node
+```
 
+#### Designator Node ####
+
+The `DESIG` node encodes a designator.
+
+```
 designatorNode :=
   '(' DESIG head tail ')'
   ;
-  
+
 head :=
   identNode | qualidentNode | derefNode
   ;
-  
+
 tail :=
   fieldSelectorNode | arrayIndexNode
   ;
-  
-  
-(67) DEREF -- Pointer Dereference Node
+```
 
+#### Pointer Dereference Node ####
+
+The `DEREF` node encodes a pointer dereference.
+
+```
 derefNode :=
   '(' DEREF designator ')'
   ;
-    
-  
-(68) NEG -- Arithmetic Negation Sub-Expression Node
+```
 
+#### Arithmetic Negation Sub-Expression Node ####
+
+The `NEQ` node encodes a sub-expression of the form `- expr`.
+
+```
 negNode :=
   '(' NEG right ')'
   ;
-  
+
 right : exprNode ;
+```
 
-  
-(69) NOT -- Logical Negation Sub-Expression Node
+#### Logical Negation Sub-Expression Node ####
 
+The `NOT` node encodes a sub-expression of the form `NOT expr`.
+
+```
 notNode :=
   '(' NOT right ')'
   ;
+```
   
-  
-(70) EQ -- Equality Sub-Expression Node
+#### Equality Sub-Expression Node ####
 
+The `EQ` node encodes a sub-expression of the form `expr1 = expr2`.
+
+```
 eqNode :=
   '(' EQ left right ')'
   ;
-  
+
 left : exprNode ;
+```
 
+#### Inequality Sub-Expression Node ####
 
-(71) NEQ -- Inequality Sub-Expression Node
+The `NEQ` node encodes a sub-expression of the form `expr1 # expr2`.
 
+```
 neqNode :=
   '(' NEQ left right ')'
   ;
-  
-  
-(72) LT -- Less-Than Sub-Expression Node
+```
 
+#### Less-Than Sub-Expression Node ####
+
+The `LT` node encodes a sub-expression of the form `expr1 < expr2`.
+
+```
 ltNode :=
-  '(' '<' left right ')'
+  '(' LT left right ')'
   ;
+```
   
-  
-(73) LTEQ -- Less-Than-Or-Equal Sub-Expression Node
+#### Less-Than-Or-Equal Sub-Expression Node ####
 
+The `LTEQ` node encodes a sub-expression of the form `expr1 <= expr2`.
+
+```
 ltEqNode :=
-  '(' '<=' left right ')'
+  '(' LTEQ left right ')'
   ;
-  
-  
-(74) GT -- Greater-Than Sub-Expression Node
+```
 
+#### Greater-Than Sub-Expression Node ####
+
+The `LT` node encodes a sub-expression of the form `expr1 > expr2`.
+
+```
 gtNode :=
-  '(' '>' left right ')'
+  '(' GT left right ')'
   ;
+```
   
-  
-(75) GTEQ -- Greater-Than-Or-Equal Sub-Expression Node
+#### Greater-Than-Or-Equal Sub-Expression Node ####
 
+The `GTEQ` node encodes a sub-expression of the form `expr1 >= expr2`.
+
+```
 gtEqNode :=
-  '(' '>=' left right ')'
+  '(' GTEQ left right ')'
   ;
-  
-  
-(76) IN -- Set Membership Sub-Expression Node
+```
 
+#### Set Membership Sub-Expression Node ####
+
+The `IN` node encodes a sub-expression of the form `expr1 IN expr2`.
+
+```
 inNode :=
   '(' IN left right ')'
   ;
-  
-  
-(77) PLUS -- Plus Sub-Expression Node
+```
 
+#### Plus Sub-Expression Node ####
+
+The `PLUS` node encodes a sub-expression of the form `expr1 + expr2`.
+
+```
 plusNode :=
-  '(' '+' left right ')'
+  '(' PLUS left right ')'
   ;
+```
   
-  
-(78) MINUS -- Minus Sub-Expression Node
+#### Minus Sub-Expression Node ####
 
+The `MINUS` node encodes a sub-expression of the form `expr1 - expr2`.
+
+```
 minusNode :=
   '(' '-' left right ')'
   ;
-  
-  
-(79) OR -- Logical Disjunction Sub-Expression Node
+```
 
+#### Logical Disjunction Sub-Expression Node ####
+
+The `OR` node encodes a sub-expression of the form `expr1 OR expr2`.
+
+```
 orNode :=
   '(' OR left right ')'
   ;
-  
-  
-(80) ASTERISK -- Asterisk Sub-Expression Node
+```
 
+#### Asterisk Sub-Expression Node ####
+
+The `ASTERISK` node encodes a sub-expression of the form `expr1 * expr2`.
+
+```
 asteriskNode :=
-  '(' '*' left right ')'
+  '(' ASTERISK left right ')'
   ;
+```
   
-  
-(81) SOLIDUS -- Solidus Sub-Expression Node
+#### Solidus Sub-Expression Node ####
 
+The `SOLIDUS` node encodes a sub-expression of the form `expr1 / expr2`.
+
+```
 solidusNode :=
-  '(' '/' left right ')'
+  '(' SOLIDUS left right ')'
   ;
-  
-  
-(82) DIV -- Euclidean Division Sub-Expression Node
+```
 
+#### Euclidean Division Sub-Expression Node ####
+
+The `DIV` node encodes a sub-expression of the form `expr1 DIV expr2`.
+
+```
 divNode :=
   '(' DIV left right ')'
   ;
-  
-  
-(83) MOD -- Remainder of Euclidean Division Sub-Expression Node
+```
 
+#### Remainder of Euclidean Division Sub-Expression Node ####
+
+The `MOD` node encodes a sub-expression of the form `expr1 MOD expr2`.
+
+```
 modulusNode :=
   '(' MOD left right ')'
   ;
-  
-  
-(84) AND -- Logical Conjunction Sub-Expression Node
+```
 
+#### Logical Conjunction Sub-Expression Node ####
+
+The `AND` node encodes a sub-expression of the form `expr1 AND expr2`.
+
+```
 andNode :=
   '(' AND left right ')'
   ;
-  
-  
-(85) FCALL -- Function Call Sub-Expression Node
+```
 
+#### Function Call Sub-Expression Node ####
+
+The `FCALL` node encodes a function call sub-expression.
+
+```
 funcCallNode :=
   '( FCALL designator actualParams ')'
   ;
+```
   
-  
-(86) SETVAL -- Set Value Sub-Expression Node
+#### Set Value Sub-Expression Node ####
 
+The `SETVAL` node encodes a set value sub-expression.
+
+```
 setValNode :=
   '( SETVAL setTypeIdent elementList ')'
   ;
-  
+
 setTypeIdent :=
   ident | qualident | emptyNode
   ;
-  
+
 elementList :=
   actualParams | emptyNode
   ;
-  
-  
+```
+
 (87) FILENAME -- File Node
 
 Signature: (FILENAME "filename")
