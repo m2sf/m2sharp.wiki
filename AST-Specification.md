@@ -1160,7 +1160,7 @@ identNode :=
 The `IDENTLIST` node encodes an identifier list.
 
 #### Graph ####
-![root](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/root.png)
+![root](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/identlist.png)
 
 #### S-Expression ####
 ```
