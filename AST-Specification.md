@@ -1155,14 +1155,24 @@ identNode :=
   ;
   
   
-(90) IDENTLIST -- Identifier List Node
+### Identifier List Node
 
-Signature: (IDENTLIST "foo" "bar" "baz" ...)
+The `IDENTLIST` node encodes an identifier list.
 
+#### Graph ####
+![root](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/root.png)
+
+#### S-Expression ####
+```
 identListNode :=
   '(' IDENTLIST ( '"' Ident '"' )+ ')'
   ;
-  
+```
+
+#### Example ####
+```
+(IDENTLIST "foo" "bar" "baz" ...)
+```
   
 (91) QUALIDENT -- Qualified Identifier Node
 
