@@ -50,8 +50,11 @@ emptyNode :=
 #### Root Node ####
 
 The `AST` node encodes the **root** of the syntax tree.
+
+Graph
 ![root](https://github.com/m2sf/m2sharp/blob/master/png/ast/root.png)
 
+S-Expression
 ```
 astRecord :=
   '(' AST filename options compilationUnit ')'
@@ -69,8 +72,11 @@ compilationUnit :=
 #### Definition Module Node ####
 
 The `DEFMOD` node encodes a definition module.
+
+Graph
 ![defmod](https://github.com/m2sf/m2sharp/blob/master/png/ast/defmod.png)
 
+S-Expression
 ```
 defModuleNode :=
   '(' DEFMOD moduleIdent importList definitionList ')'
