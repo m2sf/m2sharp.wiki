@@ -56,7 +56,7 @@ Graph
 
 S-Expression
 ```
-astRecord :=
+astRoot :=
   '(' AST filename options compilationUnit ')'
   ;
 
