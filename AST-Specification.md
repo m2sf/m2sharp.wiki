@@ -1,4 +1,4 @@
-## Abstract Syntax Tree Specification ###
+## Abstract Syntax Tree ###
 
 M2Sharp encodes valid Modula-2 input in memory as an abstract syntax tree (AST).
 
@@ -87,7 +87,7 @@ definitionList :=
 
 #### Import List Node ####
 
-The `IMPLIST` node encodes an import list.
+The `IMPLIST` node encodes the entirety of import directives in a module.
 
 ```
 importListNode :=
@@ -115,13 +115,15 @@ identList := identListNode ; /* terminal node */
 
 The `UNQIMP` node encodes an unqualified import directive.
 
+```
 unqImportNode :=
   '(' UNQIMP moduleIdent identList ')'
   ;
+```
 
 #### Definition List Node ####
 
-The `DEFLIST` node encodes a definition list.
+The `DEFLIST` node encodes one or more definitions.
 
 ```
 definitionListNode :=
@@ -363,6 +365,7 @@ defaultFieldListSeq :=
 The `VARIANTLIST` node encodes a variant list within a variant field list.
 
 ```
+variantList :=
   '(' VARIANTLIST variantNode+ ')'
   ;
 ```
