@@ -53,8 +53,13 @@
 #### type ####
 ![Type](https://github.com/m2sf/m2-syntax-diagrams/blob/master/png/type.png)
 
-#### derivedOrSubrangeType ####
+#### derivedOrSubrangeType (PIM) ####
+![Derived Type Or Subrange Type](https://github.com/m2sf/m2-syntax-diagrams/blob/master/png/derivedOrSubrangeTypePIM.png)
+<br>&nbsp;<sup>**&bigtriangleup; PIM dialects only**</sup>
+
+#### derivedOrSubrangeType (Extended) ####
 ![Derived Type Or Subrange Type](https://github.com/m2sf/m2-syntax-diagrams/blob/master/png/derivedOrSubrangeType.png)
+<br>&nbsp;<sup>**&bigtriangleup; Extended dialect only**</sup>
 
 #### typeIdent ####
 ![Type Identifier](https://github.com/m2sf/m2-syntax-diagrams/blob/master/png/typeIdent.png)
