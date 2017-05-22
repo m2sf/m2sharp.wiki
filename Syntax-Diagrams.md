@@ -162,7 +162,7 @@
 ![Procedure Header](https://github.com/m2sf/m2-syntax-diagrams/blob/master/png/procedureHeader.png)
 
 #### procedureSignature ####
-![Procedure Signature](https://github.com/m2sf/m2sharp/blob/master/png/procedureSignature.png)
+![Procedure Signature](https://github.com/m2sf/m2-syntax-diagrams/blob/master/png/procedureSignature.png)
 
 #### formalParams ####
 ![Formal Parameters](https://github.com/m2sf/m2-syntax-diagrams/blob/master/png/formalParams.png)
@@ -368,3 +368,118 @@
 
 #### runtimeExpression ####
 ![Runtime Expression](https://github.com/m2sf/m2-syntax-diagrams/blob/master/png/runtimeExpression.png)
+
+### Terminals ###
+
+#### Ident (default) ####
+![Identifier](https://github.com/m2sf/m2-syntax-diagrams/blob/master/png/Ident.png)
+<br>&nbsp;<sup>**&bigtriangleup; Extended dialect only**</sup>
+
+#### Ident (with option --lowline-identifiers) ####
+![Identifier](https://github.com/m2sf/m2-syntax-diagrams/blob/master/png/IdentOPT.png)
+<br>&nbsp;<sup>**&bigtriangleup; Extended dialect only**</sup>
+
+#### M2Ident ####
+![Modula-2 Identifier](https://github.com/m2sf/m2-syntax-diagrams/blob/master/png/M2Ident.png)
+
+#### LetterOrDigit ####
+![Letter or Digit](https://github.com/m2sf/m2-syntax-diagrams/blob/master/png/LetterOrDigit.png)
+
+#### ForeignIdent ####
+![Foreign Identifier](https://github.com/m2sf/m2-syntax-diagrams/blob/master/png/ForeignIdent.png)
+<br>&nbsp;<sup>**&bigtriangleup; Extended dialect only**</sup>
+
+#### AlphaNumSeq ####
+![Alpha-Numeric Sequence](https://github.com/m2sf/m2-syntax-diagrams/blob/master/png/AlphaNumSeq.png)
+
+#### NumberLiteral (PIM) ####
+![Number Literal](https://github.com/m2sf/m2-syntax-diagrams/blob/master/png/NumberLiteralPIM.png)
+<br>&nbsp;<sup>**&bigtriangleup; PIM dialects only**</sup>
+
+#### NumberLiteral (Extended) ####
+![Number Literal](https://github.com/m2sf/m2-syntax-diagrams/blob/master/png/NumberLiteral.png)
+<br>&nbsp;<sup>**&bigtriangleup; Extended dialect only**</sup>
+
+#### DecimalNumberTail ####
+![Decimal Number Tail](https://github.com/m2sf/m2-syntax-diagrams/blob/master/png/DecimalNumberTail.png)
+
+#### RealNumberTail ####
+![Real Number Tail](https://github.com/m2sf/m2-syntax-diagrams/blob/master/png/RealNumberTail.png)
+
+#### Base2DigitSeq ####
+![Base-2 Digit Sequence](https://github.com/m2sf/m2-syntax-diagrams/blob/master/png/Base2DigitSeq.png)
+<br>&nbsp;<sup>**&bigtriangleup; Extended dialect only**</sup>
+
+#### Base8DigitSeq ####
+![Base-8 Digit Sequence](https://github.com/m2sf/m2-syntax-diagrams/blob/master/png/Base8DigitSeq.png)
+<br>&nbsp;<sup>**&bigtriangleup; PIM dialects only**</sup>
+
+#### Base16DigitSeq ####
+![Base-16 Digit Sequence](https://github.com/m2sf/m2-syntax-diagrams/blob/master/png/Base16DigitSeq.png)
+
+#### Digit ####
+![Digit](https://github.com/m2sf/m2-syntax-diagrams/blob/master/png/Digit.png)
+
+#### Base2Digit ####
+![Base-2 Digit](https://github.com/m2sf/m2-syntax-diagrams/blob/master/png/Base2Digit.png)
+
+#### Base8Digit ####
+![Base-8 Digit](https://github.com/m2sf/m2-syntax-diagrams/blob/master/png/Base8Digit.png)
+
+#### Base16Digit ####
+![Base-16 Digit](https://github.com/m2sf/m2-syntax-diagrams/blob/master/png/Base16Digit.png)
+
+#### StringLiteral ####
+![String Literal](https://github.com/m2sf/m2-syntax-diagrams/blob/master/png/StringLiteral.png)
+
+#### SingleQuotedString ####
+![Single-Quoted String](https://github.com/m2sf/m2-syntax-diagrams/blob/master/png/SingleQuotedString.png)
+
+#### DoubleQuotedString ####
+![Double-Quoted String](https://github.com/m2sf/m2-syntax-diagrams/blob/master/png/DoubleQuotedString.png)
+
+#### QuotableCharacter (PIM) ####
+![Quotable Character](https://github.com/m2sf/m2-syntax-diagrams/blob/master/png/QuotableCharacterPIM.png)
+<br>&nbsp;<sup>**&bigtriangleup; PIM dialects only**</sup>
+
+#### QuotableCharacter (Extended) ####
+![Quotable Character](https://github.com/m2sf/m2-syntax-diagrams/blob/master/png/QuotableCharacter.png)
+<br>&nbsp;<sup>**&bigtriangleup; Extended dialect only**</sup>
+
+#### Letter ####
+![Letter](https://github.com/m2sf/m2-syntax-diagrams/blob/master/png/Letter.png)
+
+#### NonAlphaNumQuotable ####
+![Non-Alpha-Numeric Quotable 1](https://github.com/m2sf/m2-syntax-diagrams/blob/master/png/NonAlphaNumQuotable1.png)
+![Non-Alpha-Numeric Quotable 2](https://github.com/m2sf/m2-syntax-diagrams/blob/master/png/NonAlphaNumQuotable2.png)
+![Non-Alpha-Numeric Quotable 3](https://github.com/m2sf/m2-syntax-diagrams/blob/master/png/NonAlphaNumQuotable3.png)
+
+#### EscapedCharacter ####
+![Escaped Character](https://github.com/m2sf/m2-syntax-diagrams/blob/master/png/EscapedCharacter.png)
+<br>&nbsp;<sup>**&bigtriangleup; Extended dialect only**</sup>
+
+### Pragmas ###
+
+#### pragma ####
+![Pragma](https://github.com/m2sf/m2-syntax-diagrams/blob/master/png/pragma.png)
+<br>&nbsp;<sup>**&bigtriangleup; Extended dialect only**</sup>
+
+#### pragmaBody ####
+![Pragma Body](https://github.com/m2sf/m2-syntax-diagrams/blob/master/png/pragmaBody.png)
+<br>&nbsp;<sup>**&bigtriangleup; Extended dialect only**</sup>
+
+#### ffiPragma (M2C) ####
+![FFI Pragma](https://github.com/m2sf/m2-syntax-diagrams/blob/master/png/ffiPragmaM2C.png)
+<br>&nbsp;<sup>**&bigtriangleup; M2C only**</sup>
+
+#### ffiPragma (M2J) ####
+![FFI Pragma](https://github.com/m2sf/m2-syntax-diagrams/blob/master/png/ffiPragmaM2J.png)
+<br>&nbsp;<sup>**&bigtriangleup; M2J only**</sup>
+
+#### ffiPragma (M2Sharp) ####
+![FFI Pragma](https://github.com/m2sf/m2-syntax-diagrams/blob/master/png/ffiPragmaM2Sharp.png)
+<br>&nbsp;<sup>**&bigtriangleup; M2Sharp only**</sup>
+
+#### ffidentPragma ####
+![FFIDENT Pragma](https://github.com/m2sf/m2-syntax-diagrams/blob/master/png/ffidentPragma.png)
+<br>&nbsp;<sup>**&bigtriangleup; Extended dialect only**</sup>
