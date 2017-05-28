@@ -1,6 +1,6 @@
 ## Abstract Syntax Tree ##
 
-The M2Sharp compiler encodes valid Modula-2 input in memory as an abstract syntax tree (AST).
+M2Sharp encodes valid Modula-2 input in memory as an abstract syntax tree (AST).
 
 The AST uses three kinds of nodes.
 
