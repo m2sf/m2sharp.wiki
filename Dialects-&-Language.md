@@ -68,7 +68,7 @@ bar := SYSTEM.CAST(BarType, foo); (* in place of BarType(foo) *)
 #### Module Priority ####
 Module priority syntax is recognised but always ignored.
 
-#### Obsolete Export Syntax ####
+#### Legacy Export ####
 When compiler option `--legacy-export` is used, export directives in definition modules are permitted but ignored, allowing compilation of PIM2 sources in PIM3 or PIM4 dialect mode.
 
 ## Language Features of the Extended Dialect ##
