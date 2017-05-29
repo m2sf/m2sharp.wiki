@@ -322,7 +322,7 @@ derivedType :=
 
 There are three nodes that represent the type definition part of a record type.
 
-`IDENT`, `QUALIDENT`, `SUBR`.
+`RECORD`, `EXTREC`, `VRNTREC`.
 
 ![recordtype-label](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/recordtype-label.png)
 
