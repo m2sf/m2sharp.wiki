@@ -8,9 +8,11 @@ The AST uses three kinds of nodes.
 * non-terminal nodes
 * terminal nodes
 
+
 #### The Sentinel Node ####
 
 The sentinel node `EMPTY` is used to encode the absence of an optional sub-node in non-terminal nodes.
+
 
 #### Non-Terminal Nodes ####
 
@@ -18,11 +20,13 @@ Non-terminal nodes are used to encode non-terminal symbols such as modules, impo
 
 `AST`, `DEFMOD`, `IMPLIST`, `IMPORT`, `UNQIMP`, `DEFLIST`, `CONSTDEF`, `TYPEDEF`, `PROCDEF`, `SUBR`, `ENUM`, `SET`, `ARRAY`, `RECORD`, `POINTER`, `PROCTYPE`, `EXTREC`, `VRNTREC`, `INDEXLIST`, `FIELDLISTSEQ`, `FIELDLIST`, `VFLISTSEQ`, `VFLIST`, `VARIANTLIST`, `VARIANT`, `CLABELLIST`, `CLABELS`, `FTYPELIST`, `OPENARRAY`, `CONSTP`, `VARP`, `FPARAMLIST`, `FPARAMS`, `IMPMOD`, `BLOCK`, `DECLLIST`, `TYPEDECL`, `VARDECL`, `PROC`, `MODDECL`, `VSR`, `VSFIELD`, `EXPORT`, `QUALEXP`, `STMTSEQ`, `ASSIGN`, `PCALL`, `RETURN`, `WITH`, `IF`, `SWITCH`, `LOOP`, `WHILE`, `REPEAT`, `FORTO`, `EXIT`, `ARGS`, `ELSIFSEQ`, `ELSIF`, `CASELIST`, `CASE`, `FIELD`, `INDEX`, `DESIG`, `DEREF`, `NOT`, `AND`, `OR`, `NEG`, `EQ`, `NEQ`, `LT`, `LTEQ`, `GT`, `GTEQ`, `IN`, `PLUS`, `MINUS`, `STAR`, `SLASH`, `DIV`, `MOD`, `SETDIFF`, `FCALL`, `SETVAL`.
 
+
 #### Terminal Nodes ####
 
 Terminal nodes are used to encode terminal symbols such as filenames, options, identifiers, integer literals, real number literals, character code and quoted literals.
 
 `IDENT`, `QUALIDENT`, `IDENTLIST`, `INTVAL`, `REALVAL`, `CHRVAL`, `QUOTEDVAL`, `FILENAME`, `OPTIONS`.
+
 
 ### Serialised Representation ###
 
@@ -34,9 +38,11 @@ where the actual number of sub-nodes is dependent on the node type.
 
 This form of tree representation is called an S-expression.
 
+
 ## AST Node Reference ##
 
 The structure of the AST used by M2Sharp is described below in S-expression format.
+
 
 ### Empty Node ###
 
@@ -52,6 +58,7 @@ emptyNode :=
   '(' EMPTY ')'
   ;
 ```
+
 
 ### Root Node ###
 
@@ -74,6 +81,7 @@ compilationUnit :=
   defModuleNode | impModuleNode
   ;
 ```
+
 
 ### Definition Module Node ###
 
@@ -99,6 +107,7 @@ definitionList :=
   ;
 ```
 
+
 ### Import List Node ###
 
 The `IMPLIST` node encodes the entirety of import directives in a module.
@@ -111,11 +120,23 @@ The `IMPLIST` node encodes the entirety of import directives in a module.
 importListNode :=
   '(' IMPLIST import+ ')'
   ;
+```
 
+
+### Import Nodes ###
+
+There are two types of import nodes:
+
+`IMPORT`, `UNQIMP `.
+
+![imp-label](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/imp-label.png)
+
+```
 import :=
   importNode | unqImportNode
   ;
 ```
+
 
 ### Qualified Import Node ###
 
@@ -133,6 +154,7 @@ importNode :=
 identList := identListNode ; /* terminal node */
 ```
 
+
 ### Unqualified Import Node ###
 
 The `UNQIMP` node encodes an unqualified import directive.
@@ -147,6 +169,7 @@ unqImportNode :=
   ;
 ```
 
+
 ### Definition List Node ###
 
 The `DEFLIST` node encodes one or more definitions.
@@ -159,11 +182,24 @@ The `DEFLIST` node encodes one or more definitions.
 definitionListNode :=
   '(' DEFLIST definition+ ')'
   ;
+```
+
+
+### Definition Nodes ###
+
+There are four types of definition nodes:
+
+`CONSTDEF`, `TYPEDEF`, `VARDECL`, `PROCDEF `.
+
+![definition-label](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/definition-label.png)
+
+```
   
 definition :=
   constDefNode | typeDefNode | varDeclNode | ProcDefNode
   ;
 ```
+
 
 ### Constant Definition Node ###
 
@@ -179,6 +215,7 @@ constDefNode :=
   ;
 ```  
 
+
 ### Type Definition Node ###
 
 The `TYPEDEF` node encodes a type definition.
@@ -186,22 +223,14 @@ The `TYPEDEF` node encodes a type definition.
 #### Graph ####
 ![typedef](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/typedef.png)
 
-![type](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/type.png)
-
-
 #### S-Expression ####
 ```
 typeDefNode :=
   '(' TYPEDEF identNode ( typeNode | emptyNode ) ')'
   ;
-
-typeNode :=
-  identNode | qualidentNode |
-  subrTypeNode | enumTypeNode | setTypeNode | arrayTypeNode | recTypeNode |
-  extRecTypeNode | vrntRecTypeNode | pointerTypeNode | procTypeNode
-  ;
 ```
-  
+
+
 ### Procedure Definition Node ###
 
 The `PROCDEF` node encodes a procedure definition.
@@ -219,6 +248,61 @@ formalParamList :=
   formalParamListNode | emptyNode
   ;
 ```  
+
+
+### Type Nodes ###
+
+There are eleven nodes that may represent the definition part of a type definition or an anonymous type. 
+
+`IDENT`, `QUALIDENT`, `SUBR`, `ENUM `, `SET`, `ARRAY`, `RECORD`, `EXTREC`, `VRNTREC`, `POINTER`, `PROCTYPE`.
+
+![type-label](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/type-label.png)
+
+```
+typeNode :=
+  identNode | qualidentNode |
+  subrTypeNode | enumTypeNode | setTypeNode | arrayTypeNode | recTypeNode |
+  extRecTypeNode | vrntRecTypeNode | pointerTypeNode | procTypeNode
+  ;
+```
+
+There are nine nodes that may represent the type definition part of a field definition or array base type. 
+
+`IDENT`, `QUALIDENT`, `SUBR`, `ENUM `, `SET`, `ARRAY`, `RECORD`, `POINTER`, `PROCTYPE`.
+
+![fieldtype-label](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/fieldtype-label.png)
+
+```
+fieldType :=
+  identNode | qualidentNode | subrTypeNode | enumTypeNode | setTypeNode |
+  arrayTypeNode | recTypeNode | pointerTypeNode | procTypeNode
+  ;
+```
+
+There are three nodes that may represent the type definition part of a derived type.
+
+`IDENT`, `QUALIDENT`, `SUBR`.
+
+![derivedtype-label](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/derivedtype-label.png)
+
+```
+derivedType :=
+  identNode | qualidentNode | subrTypeNode
+  ;
+```
+
+There are three nodes that represent the type definition part of a record type.
+
+`IDENT`, `QUALIDENT`, `SUBR`.
+
+![recordtype-label](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/recordtype-label.png)
+
+```
+recordType :=
+  recTypeNode | extRecTypeNode | vrntRecTypeNode
+  ;
+```
+
 
 ### Subrange Type Definition Node ###
 
@@ -242,6 +326,7 @@ subrBaseType :=
   ;
 ```
 
+
 ### Enumeration Type Definition Node ###
 
 The `ENUM` node encodes an enumeration type definition.
@@ -255,7 +340,8 @@ enumTypeNode :=
   '(' ENUM identListNode ')'
   ;
 ```
-  
+
+
 ### Set Type Definition Node ###
 
 The `SET` node encodes a set type definition.
@@ -270,9 +356,10 @@ setTypeNode :=
   ;
 
 countableType :=
-  identNode | qualidentNode | subrTypeNode | enumTypeNode
+  qualidentNode | subrTypeNode | enumTypeNode
   ; 
 ```  
+
 
 ### Array Type Definition Node ###
 
@@ -290,6 +377,7 @@ arrayTypeNode :=
 arrayBaseType := fieldType ;
 ```
 
+
 ### Simple Record Type Definition Node ###
 
 The `RECORD` node encodes a non-variant non-extensible record type definition.
@@ -304,6 +392,7 @@ recTypeNode :=
   ;
 ```
 
+
 ### Pointer Type Definition Node ###
 
 The `POINTER` node encodes a pointer type definition.
@@ -317,7 +406,8 @@ pointerTypeNode :=
   '(' POINTER typeNode ')'
   ;
 ```
-  
+
+
 ### Procedure Type Definition Node ###
 
 The `PROCTYPE` node encodes a procedure type definition.
@@ -340,6 +430,7 @@ returnedType :=
    ;
 ```
 
+
 ### Extensible Record Type Definition Node ###
 
 The `EXTREC` node encodes an extensible record type definition.
@@ -354,9 +445,10 @@ extRecTypeNode :=
   ;
 
 recBaseType :=
-  identNode | qualidentNode
+  qualidentNode
   ;
 ```
+
 
 ### Variant Record Type Definition Node ###
 
@@ -371,6 +463,7 @@ variantRecTypeNode :=
   '(' VRNTREC variantFieldListSeqNode ')'
   ;
 ```
+
 
 ### Array Index Type List Node ###
 
@@ -388,6 +481,7 @@ indexTypeListNode :=
 indexType := countableType ;
 ```
 
+
 ### Simple FieldList Sequence Node ###
 
 The `FIELDLISTSEQ` node encodes a non-variant field list sequence within a record type definition.
@@ -402,6 +496,7 @@ fieldListSeqNode :=
   ;
 ```
 
+
 ### Simple FieldList Node ###
 
 The `FIELDLIST` node encodes a non-variant field list within a field list sequence
@@ -414,12 +509,8 @@ The `FIELDLIST` node encodes a non-variant field list within a field list sequen
 fieldListNode :=
   '(' FIELDLIST identListNode fieldType ')'
   ;
-
-fieldType :=
-  identNode | qualidentNode | subrTypeNode | enumTypeNode | setTypeNode |
-  arrayTypeNode | recTypeNode | pointerTypeNode | procTypeNode
-  ;
 ```
+
 
 ### Variant FieldList Sequence Node ###
 
@@ -434,7 +525,8 @@ variantFieldListSeqNode :=
   '(' VFLISTSEQ ( fieldListNode | variantFieldListNode )+ ')'
   ;
 ```
-  
+
+
 ### Variant Field List Node ###
 
 The `VFLIST` node encodes a variant field list within a variant record field list sequence.
@@ -453,13 +545,14 @@ caseIdent :=
   ;
 
 caseType :=
-  identNode | qualidentNode
+  qualidentNode
   ;
 
 defaultFieldListSeq :=
   fieldListSeqNode | emptyNode
   ;
 ```
+
 
 ### Variant List Node ###
 
@@ -474,7 +567,8 @@ variantList :=
   '(' VARIANTLIST variantNode+ ')'
   ;
 ```
-  
+
+
 ### Variant Node ###
 
 The `VARIANT` node encodes a variant within a variant list.
@@ -488,7 +582,8 @@ variantNode :=
   '(' VARIANT caseLabelListNode fieldListSeqNode ')'
   ;
 ```
-  
+
+
 ### Case Label List Node ###
 
 The `CLABELLIST` node encodes a case label list within a variant record definition or case statement.
@@ -502,6 +597,7 @@ caseLabelListNode :=
   '(' CLABELLIST caseLabelsNode+ ')
   ;
 ```
+
 
 ### Case Labels Node ###
 
@@ -520,6 +616,7 @@ startLabel := exprNode ;
 
 endLabel :=  exprNode | emptyNode ;
 ```
+
 
 ### Formal Type List Node ###
 
@@ -546,7 +643,8 @@ attrFormalType :=
   constAttrFormalTypeNode | varAttrFormalTypeNode
   ;
 ```
-  
+
+
 ### Open Array Parameter Node ###
 
 The `OPENARRAY` node encodes an open array parameter within a formal type list.
@@ -565,6 +663,7 @@ typeIdent :=
   ;
 ```
 
+
 ### CONST Parameter Node ###
 
 The `CONSTP` node encodes a `CONST` parameter within a formal type list.
@@ -578,6 +677,7 @@ constAttrFormalTypeNode :=
   '(' CONSTP simpleFormalType ')'
   ;
 ```
+
 
 ### VAR Parameter Node ###
 
@@ -593,6 +693,7 @@ varAttrFormalTypeNode :=
   ;
 ```
 
+
 ### Formal Parameter List Node ###
 
 The `FPARAMLIST` node encodes a formal parameter list within a procedure type definition or procedure signature.
@@ -607,6 +708,7 @@ formalParamListNode :=
   ;
 ```
 
+
 ### Formal Parameters Node ###
 
 The `FPARAMS` node encodes formal parameters within a formal parameter list.
@@ -620,7 +722,8 @@ formalParamsNode :=
   '(' FPARAMS identListNode formalTypeNode ')'
   ;
 ```
-  
+
+
 ### Program Or Implementation Module Node ###
 
 The `IMPMOD` node encodes an implementation module.
@@ -634,7 +737,8 @@ impModuleNode :=
   '(' IMPMOD moduleIdent importListNode blockNode ')'
   ;
 ```
-  
+
+
 ### Block Node ###
 
 The `BLOCK` node encodes a block within a module or procedure.
@@ -656,7 +760,8 @@ body :=
   statementSeqNode | emptyNode
   ;
 ```
-  
+
+
 ### Declaration List Node ###
 
 The `DECLLIST` node encodes one or more declarations within a block.
@@ -669,11 +774,23 @@ The `DECLLIST` node encodes one or more declarations within a block.
 declarationListNode :=
   '(' DECLLIST declarationNode+ ')'
   ;
+```
 
+
+### Declaration Nodes ###
+
+There are five types of declaration nodes:
+
+`CONSTDEF`, `TYPEDECL`, `VARDECL`, `PROC`, `MODDECL`.
+
+![declaration-label](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/declaration-label.png)
+
+```
 declarationNode :=
   constDefNode | typeDeclNode | varDeclNode | procDeclNode | modDeclNode
   ;
 ```
+
 
 ### Type Declaration Node ###
 
@@ -689,6 +806,7 @@ typeDeclNode :=
   ;
 ```
 
+
 ### Variable Declaration Node ###
 
 The `VARDECL` node encodes a variable or field declaration.
@@ -703,6 +821,7 @@ varDeclNode :=
   ;
 ```
 
+
 ### Procedure Declaration Node ###
 
 The `PROC` node encodes a procedure declaration.
@@ -716,6 +835,7 @@ procDeclNode :=
   '(' PROC identNode formalParamListNode returnedType blockNode ')'
   ;
 ```
+
 
 ### Module Declaration Node ###
 
@@ -735,6 +855,7 @@ exportList :=
   ;
 ```
 
+
 ### Variable Size Record Type Declaration Node ###
 
 The `VSR` node encodes a variable size record type declaration.
@@ -748,6 +869,7 @@ vsrTypeNode :=
   '(' VSR fieldListSeqNode varSizeFieldNode ')'
   ;
 ```
+
 
 ### Variable Size Field Node ###
 
@@ -769,6 +891,7 @@ determinantField := IdentNode ;
 varSizeFieldType := qualidentNode ;
 ```
 
+
 ### Unqualified Export Node ###
 
 The `EXPORT` node encodes an unqualified export directive within a local module declaration.
@@ -782,6 +905,7 @@ unqualExportNode :=
   '(' EXPORT identListNode ')'
   ;
 ```
+
 
 ### Qualified Export Node ###
 
@@ -797,6 +921,7 @@ qualExportNode :=
   ;
 ```
 
+
 ### Statement Sequence Node ###
 
 The `STMTSEQ` node encodes a statement sequence.
@@ -809,13 +934,43 @@ The `STMTSEQ` node encodes a statement sequence.
 statementSeqNode :=
   '(' STMTSEQ statementNode+ ')'
   ;
+```
 
+
+### Statement Nodes ###
+
+There are eleven types of statement nodes:
+
+`ASSIGN`, `PCALL `, `RETURN`, `WITH`, `IF`, `SWITCH`, `LOOP`, `WHILE`, `REPEAT`, `FORTO`, `EXIT`.
+
+![stmt-label](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/stmt-label.png)
+
+```
 statementNode :=
-  assignmentNode | procCallNode | returnStmtNode | withStmtNode | ifStmtNode |
-  caseStmtNode | loopStmtNode | whileStmtNode | repeatStmtNode | forStmtNode |
-  exitStmtNode
+  ASSIGN | controlStmt | WITH
   ;
 ```
+
+Nine statement nodes represent control statements:
+
+![ctrlstmt-label](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/ctrlstmt-label.png)
+
+```
+controlStmt :=
+  PCALL | RETURN | IF | SWITCH | loopCtrlStmt
+  ;
+```
+
+Five statement nodes represent loop control statements:
+
+![loopctrlstmt-label](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/loopctrlstmt-label.png)
+
+```
+loopCtrlStatement :=
+  loopStmtNode | whileStmtNode | repeatStmtNode | ForToStmtNode | EXIT
+  ;
+```
+
 
 ### Assignment Node ###
 
@@ -834,7 +989,8 @@ designator :=
   identNode | qualidentNode | derefNode | designatorNode
   ;
 ```
-  
+
+
 ### Procedure Call Node ###
 
 The `PCALL` node encodes a procedure call statement.
@@ -852,6 +1008,7 @@ actualParams :=
   actualParamsNode | emptyNode
   ;
 ```
+
 
 ### RETURN Statement Node ###
 
@@ -871,6 +1028,7 @@ returnValue :=
   ;
 ```
 
+
 ### WITH Statement Node ###
 
 The `WITH` node encodes a `WITH` statement.
@@ -884,6 +1042,7 @@ withStmtNode :=
   '(' WITH designator statementSeqNode ')'
   ;
 ```
+
 
 ### IF Statement Node ###
 
@@ -909,6 +1068,7 @@ elseBranch :=
   ;
 ```
 
+
 ### CASE Statement Node ###
 
 The `SWITCH` node encodes a `CASE` statement.
@@ -919,9 +1079,10 @@ The `SWITCH` node encodes a `CASE` statement.
 #### S-Expression ####
 ```
 caseStmtNode :=
-  '(' SWITCH exprNode caseListNode elseBranch ')'
+  '(' SWITCH designator caseListNode elseBranch ')'
   ;
 ```
+
 
 ### LOOP Statement Node ###
 
@@ -937,6 +1098,7 @@ loopStmtNode :=
   ;
 ```
 
+
 ### WHILE Statement Node ###
 
 The `WHILE` node encodes a `WHILE` statement.
@@ -951,6 +1113,7 @@ whileStmtNode :=
   ;
 ```
 
+
 ### REPEAT Statement Node ####
 
 The `REPEAT` node encodes a `REPEAT` statement.
@@ -964,6 +1127,7 @@ repeatStmtNode :=
   '(' REPEAT statementSeqNode exprNode ')'
   ;
 ```
+
 
 ### FOR Statement Node ###
 
@@ -987,6 +1151,7 @@ stepValue :=
   ;
 ```
 
+
 ### EXIT Statement Node ###
 
 The `EXIT` node encodes an `EXIT` statement.
@@ -1000,7 +1165,8 @@ exitStmtNode :=
   '(' EXIT ')'
   ;
 ```
-  
+
+
 ### Actual Parameters Node ###
 
 The `ARGS` node encodes actual parameters in a procedure or function call.
@@ -1014,6 +1180,7 @@ actualParamsNode :=
   '(' ARGS exprNode+ ')'
   ;
 ```
+
 
 ### ELSIFSEQ Node ###
 
@@ -1029,6 +1196,7 @@ elsifSeqNode :=
   ;
 ```
 
+
 ### ELSIF Node ###
 
 The `ELSIF` node encodes a single `ELSIF` branch within an `IF` statement.
@@ -1042,6 +1210,7 @@ elsifNode :=
   '(' ELSIF exprNode statementSeqNode ')'
   ;
 ```
+
 
 ### CASE List Node ###
 
@@ -1057,6 +1226,7 @@ caseListNode :=
   ;
 ```
 
+
 ### CASE Branch Node ###
 
 The `CASE` node encodes a case branch within a `CASE` statement.
@@ -1070,6 +1240,7 @@ caseBranchNode :=
   '(' CASE caseLabelListNode statementSeqNode ')'
   ;
 ```
+
 
 ### Set Element List Node ###
 
@@ -1089,6 +1260,7 @@ element :=
   ;
 ```
 
+
 ### Expression Range Node ###
 
 The `RANGE` node encodes a value range.
@@ -1107,19 +1279,25 @@ lowerValue := expr ;
 upperValue := expr ;
 ```
 
+
 ### Record Field Selector Node ###
 
 The `FIELD` node encodes a record field selector.
 
+#### Graph ####
+![field](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/field.png)
+
+#### S-Expression ####
 ```
 fieldSelectorNode :=
   '(' FIELD selector ')'
   ;
 
 selector :=
-  identNode | qualidentNode | designatorNode
+  qualidentNode | designatorNode
   ;
 ```
+
 
 ### Array Index Node ###
 
@@ -1145,6 +1323,7 @@ exprNode :=
   ;
 ```
 
+
 ### Designator Node ###
 
 The `DESIG` node encodes a designator.
@@ -1159,13 +1338,14 @@ designatorNode :=
   ;
 
 head :=
-  identNode | qualidentNode | derefNode
+  qualidentNode | derefNode
   ;
 
 tail :=
-  fieldSelectorNode | arrayIndexNode
+  fieldSelectorNode | arrayIndexNode | emptyNode
   ;
 ```
+
 
 ### Pointer Dereference Node ###
 
@@ -1185,6 +1365,73 @@ pointer :=
   ;
 ```
 
+
+### Expression Nodes ###
+
+There are 25 nodes that may represent expressions or sub-expressions:
+
+`NOT`, `AND `, `OR`, `EQ`, `NEQ`, `LT`, `LTEQ`, `GT`, `GTEQ`, `IN`,
+`NEG`, `PLUS`, `MINUS`, `STAR`, `SLASH`, `DIV`, `MOD`, `SETDIFF`,
+`DESIG `, `FCALL `, `SETVAL `, `INTVAL`, `REALVAL`, `CHRVAL`, `QUOTEDVAL`.
+
+![expr-label](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/expr-label.png)
+
+```
+expr :=
+  boolExpr | relationalExpr | arithmeticExpr |
+  DESIG | FCALL | SETVAL | literalValue
+  ;
+```
+
+There are three boolean expression nodes:
+
+`NOT`, `AND`, `OR`.
+
+![boolexpr-label](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/boolexpr-label.png)
+
+```
+boolExpr :=
+  NOT | AND | OR
+  ;
+```
+
+There are seven relational expression nodes:
+
+`EQ`, `NEQ`, `LT`, `LTEQ`, `GT`, `GTEQ`, `IN`.
+
+![relexpr-label](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/relexpr-label.png)
+
+```
+relationalExpr :=
+  EQ | NEQ | LT | LTEQ | GT | GTEQ | IN
+  ;
+```
+
+There are eight arithmetic expression nodes:
+
+`NEG`, `PLUS`, `MINUS`, `STAR`, `SLASH`, `DIV`, `MOD`, `SETDIFF`.
+
+![arithmexpr-label](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/arithmexpr-label.png)
+
+```
+arithmeticExpr :=
+  NEG | PLUS | MINUS | STAR | SLASH | DIV | MOD | SETDIFF
+  ;
+```
+
+There are four literal value expression nodes:
+
+`INTVAL`, `REALVAL`, `CHRVAL`, `QUOTEDVAL`.
+
+![litval-label](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/litval-label.png)
+
+```
+literalValue :=
+  INTVAL | REALVAL | CHRVAL | QUOTEDVAL
+  ;
+```
+
+
 ### Logical Negation Expression Node ###
 
 The `NOT` node encodes an expression of the form `NOT expr`.
@@ -1198,7 +1445,8 @@ notNode :=
   '(' NOT right ')'
   ;
 ```
-  
+
+
 ### Logical Conjunction Expression Node ###
 
 The `AND` node encodes an expression of the form `expr1 AND expr2`.
@@ -1213,6 +1461,7 @@ andNode :=
   ;
 ```
 
+
 ### Logical Disjunction Expression Node ###
 
 The `OR` node encodes an expression of the form `expr1 OR expr2`.
@@ -1226,6 +1475,7 @@ orNode :=
   '(' OR left right ')'
   ;
 ```
+
 
 ### Equality Expression Node ###
 
@@ -1243,6 +1493,7 @@ eqNode :=
 left : exprNode ;
 ```
 
+
 ### Inequality Expression Node ###
 
 The `NEQ` node encodes an expression of the form `expr1 # expr2`.
@@ -1257,6 +1508,7 @@ neqNode :=
   ;
 ```
 
+
 ### Less-Than Expression Node ###
 
 The `LT` node encodes an expression of the form `expr1 < expr2`.
@@ -1270,7 +1522,8 @@ ltNode :=
   '(' LT left right ')'
   ;
 ```
-  
+
+
 ### Less-Than-Or-Equal Expression Node ###
 
 The `LTEQ` node encodes an expression of the form `expr1 <= expr2`.
@@ -1285,6 +1538,7 @@ ltEqNode :=
   ;
 ```
 
+
 ### Greater-Than Expression Node ###
 
 The `GT` node encodes an expression of the form `expr1 > expr2`.
@@ -1298,7 +1552,8 @@ gtNode :=
   '(' GT left right ')'
   ;
 ```
-  
+
+
 ### Greater-Than-Or-Equal Expression Node ###
 
 The `GTEQ` node encodes an expression of the form `expr1 >= expr2`.
@@ -1313,6 +1568,7 @@ gtEqNode :=
   ;
 ```
 
+
 ### Set Membership Expression Node ###
 
 The `IN` node encodes an expression of the form `expr1 IN expr2`.
@@ -1326,6 +1582,7 @@ inNode :=
   '(' IN left right ')'
   ;
 ```
+
 
 ### Arithmetic Negation Expression Node ###
 
@@ -1343,6 +1600,7 @@ negNode :=
 right : exprNode ;
 ```
 
+
 ### Plus Expression Node ###
 
 The `PLUS` node encodes an expression of the form `expr1 + expr2`.
@@ -1356,7 +1614,8 @@ plusNode :=
   '(' PLUS left right ')'
   ;
 ```
-  
+
+
 ### Minus Expression Node ###
 
 The `MINUS` node encodes an expression of the form `expr1 - expr2`.
@@ -1371,6 +1630,7 @@ minusNode :=
   ;
 ```
 
+
 ### Star Expression Node ###
 
 The `STAR` node encodes an expression of the form `expr1 * expr2`.
@@ -1384,7 +1644,8 @@ starNode :=
   '(' STAR left right ')'
   ;
 ```
-  
+
+
 ### Slash Expression Node ###
 
 The `SLASH` node encodes an expression of the form `expr1 / expr2`.
@@ -1398,6 +1659,7 @@ slashNode :=
   '(' SLASH left right ')'
   ;
 ```
+
 
 ### Euclidean Division Expression Node ###
 
@@ -1413,6 +1675,7 @@ divNode :=
   ;
 ```
 
+
 ### Remainder of Euclidean Division Expression Node ###
 
 The `MOD` node encodes an expression of the form `expr1 MOD expr2`.
@@ -1426,6 +1689,7 @@ modulusNode :=
   '(' MOD left right ')'
   ;
 ```
+
 
 ### Set Difference Expression Node ###
 
@@ -1441,6 +1705,7 @@ setDiffNode :=
   ;
 ```
 
+
 ### Function Call Expression Node ###
 
 The `FCALL` node encodes a function call expression.
@@ -1454,7 +1719,8 @@ funcCallNode :=
   '( FCALL designator actualParams ')'
   ;
 ```
-  
+
+
 ### Set Value Expression Node ###
 
 The `SETVAL` node encodes a set value expression.
@@ -1465,15 +1731,15 @@ The `SETVAL` node encodes a set value expression.
 #### S-Expression ####
 ```
 setValNode :=
-  '( SETVAL setTypeIdent elementList ')'
-  ;
-
-setTypeIdent :=
-  ident | qualident | emptyNode
+  '( SETVAL elementList setTypeIdent ')'
   ;
 
 elementList :=
   actualParams | emptyNode
+  ;
+
+setTypeIdent :=
+  ident | qualident | emptyNode
   ;
 ```
 
@@ -1517,6 +1783,7 @@ optionsNode :=
 (OPTIONS "--pim4" "--no-synonyms" "--no-coroutines" ...)
 ```
 
+
 ### Identifier Node ###
 
 The `IDENT` node encodes an identifier.
@@ -1555,7 +1822,8 @@ identListNode :=
 ```
 (IDENTLIST "foo" "bar" "baz" ...)
 ```
-  
+
+
 ### Qualified Identifier Node ###
 
 The `QUALIDENT` node encodes the component identifiers of a qualified identifier.
