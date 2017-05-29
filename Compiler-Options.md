@@ -58,6 +58,7 @@ all diagnostics are off
 #### Available in PIM3 and PIM4 dialect modes ####
     --synonyms, --no-synonyms
     --octal-literals, --no-octal-literals
+    --legacy-export, --no-legacy-export
     --explicit-cast, --no-explicit-cast
     --coroutines, --no-coroutines
     --variant-records, --no-variant-records
@@ -90,6 +91,7 @@ Set difference operator \  | on,  immutable | off, immutable | off, immutable
 Postfix ++/-- statements   | on,  immutable | off, immutable | off, immutable
 Pragma delimiters <*, *>   | on,  immutable | off, immutable | off, immutable
 ---------------------------|----------------|----------------|----------------
+Ignore PIM2 legacy exports | off, immutable | off, mutable   | off, mutable
 Subtyped cardinals         | off, immutable | off, immutable | on,  immutable
 Safe string termination    | on,  immutable | off, immutable | on,  immutable
 Import variables immutable | on,  immutable | off, immutable | off, immutable
