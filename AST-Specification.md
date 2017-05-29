@@ -28,6 +28,35 @@ Terminal nodes are used to encode terminal symbols such as filenames, options, i
 `IDENT`, `QUALIDENT`, `IDENTLIST`, `INTVAL`, `REALVAL`, `CHRVAL`, `QUOTEDVAL`, `FILENAME`, `OPTIONS`.
 
 
+### Graphical Representation ###
+
+AST nodes are represented graphically as follows:
+
+#### Non-Terminal Nodes ####
+
+Nodes are represented by rectangular boxes. Arrows indicate subnode connections.
+
+![node-legend](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/node-legend.png)
+
+#### Terminal Nodes ####
+
+The subnodes of terminal nodes are filled in grey.
+
+![termnode-legend](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/termnode-legend.png)
+
+#### Labels ####
+
+Labels are represented by rounded boxes.
+
+![label-legend](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/label-legend.png)
+
+#### Alternatives ####
+
+Labels with multiple connections represent alternatives.
+
+![altlabel-legend](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/altlabel-legend.png)
+
+
 ### Serialised Representation ###
 
 Any AST node may be represented in a serialised format of the form
