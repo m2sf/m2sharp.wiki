@@ -11,21 +11,116 @@ The AST uses three kinds of nodes.
 
 #### The Sentinel Node ####
 
-The sentinel node `EMPTY` is used to encode the absence of an optional sub-node in non-terminal nodes.
+The sentinel node [`EMPTY`](#empty-node),
+is used to encode the absence of an optional sub-node in non-terminal nodes.
 
 
 #### Non-Terminal Nodes ####
 
 Non-terminal nodes are used to encode non-terminal symbols such as modules, imports, definitions, declarations, statements and expressions.
 
-`AST`, `DEFMOD`, `IMPLIST`, `IMPORT`, `UNQIMP`, `DEFLIST`, `CONSTDEF`, `TYPEDEF`, `PROCDEF`, `SUBR`, `ENUM`, `SET`, `ARRAY`, `RECORD`, `POINTER`, `PROCTYPE`, `EXTREC`, `VRNTREC`, `INDEXLIST`, `FIELDLISTSEQ`, `FIELDLIST`, `VFLISTSEQ`, `VFLIST`, `VARIANTLIST`, `VARIANT`, `CLABELLIST`, `CLABELS`, `FTYPELIST`, `OPENARRAY`, `CONSTP`, `VARP`, `FPARAMLIST`, `FPARAMS`, `IMPMOD`, `BLOCK`, `DECLLIST`, `TYPEDECL`, `VARDECL`, `PROC`, `MODDECL`, `VSR`, `VSFIELD`, `EXPORT`, `QUALEXP`, `STMTSEQ`, `ASSIGN`, `PCALL`, `RETURN`, `WITH`, `IF`, `SWITCH`, `LOOP`, `WHILE`, `REPEAT`, `FORTO`, `EXIT`, `ARGS`, `ELSIFSEQ`, `ELSIF`, `CASELIST`, `CASE`, `FIELD`, `INDEX`, `DESIG`, `DEREF`, `NOT`, `AND`, `OR`, `NEG`, `EQ`, `NEQ`, `LT`, `LTEQ`, `GT`, `GTEQ`, `IN`, `PLUS`, `MINUS`, `STAR`, `SLASH`, `DIV`, `MOD`, `SETDIFF`, `FCALL`, `SETVAL`.
+[`AST`](#root-node),
+[`DEFMOD`](#definition-module-node),
+[`IMPLIST`](#import-list-node),
+[`IMPORT`](#qualified-import-node),
+[`UNQIMP`](#unqualified-import-node),
+[`DEFLIST`](#definition-list-node),
+[`CONSTDEF`](#constant-definition-node),
+[`TYPEDEF`](#type-definition-node),
+[`PROCDEF`](#procedure-definition-node),
+[`SUBR`](#subrange-type-definition-node),
+[`ENUM`](#enumeration-type-definition-node),
+[`SET`](#set-type-definition-node),
+[`ARRAY`](#array-type-definition-node),
+[`RECORD`](#simple-record-type-definition-node),
+[`EXTREC`](#extensible-record-type-definition-node),
+[`VRNTREC`](#variant-record-type-definition-node),
+[`POINTER`](pointer-type-definition-node),
+[`PROCTYPE`](#procedure-type-definition-node),
+[`INDEXLIST`](#array-index-type-list-node),
+[`FIELDLISTSEQ`](#simple-field-list-sequence-node),
+[`FIELDLIST`](#simple-field-list-node),
+[`VFLISTSEQ`](#variant-field-list-sequence-node),
+[`VFLIST`](#variant-field-list-node),
+[`VARIANTLIST`](#variant-list-node),
+[`VARIANT`](#variant-node),
+[`CLABELLIST`](#case-label-list-node),
+[`CLABELS`](#case-labels-node),
+[`FTYPELIST`](#formal-type-list-node),
+[`OPENARRAY`](#open-array-parameter-node),
+[`CONSTP`](#const-parameter-node),
+[`VARP`](#var-parameter-node),
+[`FPARAMLIST`](#formal-parameter-list-node),
+[`FPARAMS`](#formal-parameters-node),
+[`IMPMOD`](#program-or-implementation-module-node),
+[`BLOCK`](#block-node),
+[`DECLLIST`](#declaration-list-node),
+[`TYPEDECL`](#type-declaration-node),
+[`VARDECL`](#variable-declaration-node),
+[`PROC`](#procedure-declaration-node),
+[`MODDECL`](#module-declaration-node),
+[`VSR`](#variable-size-record-type-declaration-node),
+[`VSFIELD`](#variable-size-field-node),
+[`EXPORT`](#unqualified-export-node),
+[`QUALEXP`](#qualified-export-node),
+[`STMTSEQ`](#statement-sequence-node),
+[`ASSIGN`](#assignment-node),
+[`PCALL`](#procedure-call-node),
+[`RETURN`](#return-statement-node),
+[`WITH`](#with-statement-node),
+[`IF`](#if-statement-node),
+[`SWITCH`](#case-statement-node),
+[`LOOP`](#loop-statement-node),
+[`WHILE`](#while-statement-node),
+[`REPEAT`](#repeat-statement-node),
+[`FORTO`](#for-statement-node),
+[`EXIT`](#exit-statement-node),
+[`ARGS`](#actual-parameters-node),
+[`ELSIFSEQ`](#elsif-sequence-node),
+[`ELSIF`](#elsif-node),
+[`CASELIST`](#case-list-node),
+[`CASE`](#case-branch-node),
+[`ELEMLIST`](#set-element-list-node),
+[`RANGE`](#expression-range-node),
+[`FIELD`](#record-field-selector-node),
+[`INDEX`](#array-index-node),
+[`DESIG`](#designator-node),
+[`DEREF`](#pointer-dereference-node),
+[`NOT`](#logical-negation-expression-node),
+[`AND`](#logical-conjunction-expression-node),
+[`OR`](#logical-disjunction-expression-node),
+[`EQ`](#equality-expression-node),
+[`NEQ`](#inequality-expression-node),
+[`LT`](#less-than-expression-node),
+[`LTEQ`](#less-than-or-equal-expression-node),
+[`GT`](#greater-than-expression-node),
+[`GTEQ`](#greater-than-or-equal-expression-node),
+[`IN`](#set-membership-expression-node),
+[`NEG`](#arithmetic-negation-expression-node),
+[`PLUS`](#plus-expression-node),
+[`MINUS`](#minus-expression-node),
+[`STAR`](#star-expression-node),
+[`SLASH`](#slash-expression-node),
+[`DIV`](#euclidean-division-expression-node),
+[`MOD`](#remainder-of-euclidean-division-expression-node),
+[`SETDIFF`](#set-difference-expression-node),
+[`FCALL`](#function-call-expression-node),
+[`SETVAL`](#set-value-expression-node).
 
 
 #### Terminal Nodes ####
 
 Terminal nodes are used to encode terminal symbols such as filenames, options, identifiers, integer literals, real number literals, character code and quoted literals.
 
-`IDENT`, `QUALIDENT`, `IDENTLIST`, `INTVAL`, `REALVAL`, `CHRVAL`, `QUOTEDVAL`, `FILENAME`, `OPTIONS`.
+[`FILENAME`](#filename-node),
+[`OPTIONS`](#compiler-options-node),
+[`IDENT`](#identifier-node),
+[`IDENTLIST`](#identifier-list-node),
+[`QUALIDENT`](#qualified-identifier-node),
+[`INTVAL`](#whole-number-value-node),
+[`REALVAL`](#real-number-value-node),
+[`CHRVAL`](#character-code-value-node),
+[`QUOTEDVAL`](#quoted-character-or-string-value-node).
 
 
 ### Graphical Representation ###
@@ -70,7 +165,7 @@ This form of tree representation is called an S-expression.
 
 ## AST Node Reference ##
 
-The structure of the AST used by M2Sharp is described below in S-expression format.
+The structure of the common AST is described in detail below.
 
 
 ### Empty Node ###
@@ -156,7 +251,8 @@ importListNode :=
 
 There are two types of import nodes:
 
-`IMPORT`, `UNQIMP `.
+[`IMPORT`](#qualified-import-node),
+[`UNQIMP`](#unqualified-import-node).
 
 ![imp-label](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/imp-label.png)
 
@@ -218,7 +314,10 @@ definitionListNode :=
 
 There are four types of definition nodes:
 
-`CONSTDEF`, `TYPEDEF`, `VARDECL`, `PROCDEF `.
+[`CONSTDEF`](#constant-definition-node),
+[`TYPEDEF`](#type-definition-node),
+[`VARDECL`](#variable-declaration-node),
+[`PROCDEF`](#procedure-definition-node).
 
 ![definition-label](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/definition-label.png)
 
@@ -270,12 +369,14 @@ The `PROCDEF` node encodes a procedure definition.
 #### S-Expression ####
 ```
 procDefNode :=
-  '(' PROCDEF identNode formalParamList returnType ')'
+  '(' PROCDEF identNode formalParamList returnedType ')'
   ;
 
 formalParamList :=
   formalParamListNode | emptyNode
   ;
+
+returnedType := qualidentNode ; /* terminal node */
 ```  
 
 
@@ -283,7 +384,17 @@ formalParamList :=
 
 There are eleven nodes that may represent the definition part of a type definition or an anonymous type. 
 
-`IDENT`, `QUALIDENT`, `SUBR`, `ENUM `, `SET`, `ARRAY`, `RECORD`, `EXTREC`, `VRNTREC`, `POINTER`, `PROCTYPE`.
+[`IDENT`](#identifier-node),
+[`QUALIDENT`](#qualified-identifier-node),
+[`SUBR`](#subrange-type-definition-node),
+[`ENUM`](#enumeration-type-definition-node),
+[`SET`](#set-type-definition-node),
+[`ARRAY`](#array-type-definition-node),
+[`RECORD`](#simple-record-type-definition-node),
+[`EXTREC`](#extensible-record-type-definition-node),
+[`VRNTREC`](#variant-record-type-definition-node),
+[`POINTER`](#pointer-type-definition-node),
+[`PROCTYPE`](#procedure-type-definition-node).
 
 ![type-label](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/type-label.png)
 
@@ -295,9 +406,17 @@ typeNode :=
   ;
 ```
 
-There are nine nodes that may represent the type definition part of a field definition or array base type. 
+Nine nodes may represent the type definition part of a field definition or an array base type. 
 
-`IDENT`, `QUALIDENT`, `SUBR`, `ENUM `, `SET`, `ARRAY`, `RECORD`, `POINTER`, `PROCTYPE`.
+[`IDENT`](#identifier-node),
+[`QUALIDENT`](#qualified-identifier-node),
+[`SUBR`](#subrange-type-definition-node),
+[`ENUM`](#enumeration-type-definition-node),
+[`SET`](#set-type-definition-node),
+[`ARRAY`](#array-type-definition-node),
+[`RECORD`](#simple-record-type-definition-node),
+[`POINTER`](#pointer-type-definition-node),
+[`PROCTYPE`](#procedure-type-definition-node).
 
 ![fieldtype-label](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/fieldtype-label.png)
 
@@ -308,9 +427,11 @@ fieldType :=
   ;
 ```
 
-There are three nodes that may represent the type definition part of a derived type.
+Three nodes may represent the type definition part of a derived type.
 
-`IDENT`, `QUALIDENT`, `SUBR`.
+[`IDENT`](#identifier-node),
+[`QUALIDENT`](#qualified-identifier-node),
+[`SUBR`](#subrange-type-definition-node).
 
 ![derivedtype-label](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/derivedtype-label.png)
 
@@ -320,9 +441,11 @@ derivedType :=
   ;
 ```
 
-There are three nodes that represent the type definition part of a record type.
+Three nodes represent the type definition part of a record type.
 
-`RECORD`, `EXTREC`, `VRNTREC`.
+[`RECORD`](#simple-record-type-definition-node),
+[`EXTREC`](#extensible-record-type-definition-node),
+[`VRNTREC`](#variant-record-type-definition-node).
 
 ![recordtype-label](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/recordtype-label.png)
 
@@ -351,7 +474,7 @@ lowerBound := exprNode ;
 upperBound := exprNode ;
 
 subrBaseType :=
-  identNode | qualidentNode | emptyNode
+  qualidentNode | emptyNode
   ;
 ```
 
@@ -455,7 +578,7 @@ formalTypeList :=
   ;
 
 returnedType :=
-   identNode | qualidentNode | emptyNode
+   qualidentNode | emptyNode
    ;
 ```
 
@@ -473,9 +596,7 @@ extRecTypeNode :=
   '(' EXTREC recBaseType fieldListSeqNode ')'
   ;
 
-recBaseType :=
-  qualidentNode
-  ;
+recBaseType := qualidentNode ; /* terminal node */
 ```
 
 
@@ -573,9 +694,7 @@ caseIdent :=
   identNode | emptyNode
   ;
 
-caseType :=
-  qualidentNode
-  ;
+caseType := qualidentNode ; /* terminal node */
 
 defaultFieldListSeq :=
   fieldListSeqNode | emptyNode
@@ -643,7 +762,9 @@ caseLabelsNode :=
 
 startLabel := exprNode ;
 
-endLabel :=  exprNode | emptyNode ;
+endLabel :=
+  exprNode | emptyNode
+  ;
 ```
 
 
@@ -687,9 +808,7 @@ openArrayTypeNode :=
   '(' OPENARRAY typeIdent ')'
   ;
 
-typeIdent :=
-  identNode | qualidentNode
-  ;
+typeIdent := qualidentNode ; /* terminal node */
 ```
 
 
@@ -810,7 +929,11 @@ declarationListNode :=
 
 There are five types of declaration nodes:
 
-`CONSTDEF`, `TYPEDECL`, `VARDECL`, `PROC`, `MODDECL`.
+[`CONSTDEF`](#constant-definition-node),
+[`TYPEDECL`](#type-declaration-node),
+[`VARDECL`](#variable-declaration-node),
+[`PROC`](#procedure-declaration-node),
+[`MODDECL`](#module-declaration-node).
 
 ![declaration-label](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/declaration-label.png)
 
@@ -913,11 +1036,11 @@ varSizeFieldNode :=
   '(' VSFIELD varSizeField determinantField varSizeFieldType ')'
   ;
 
-varSizeField := IdentNode ;
+varSizeField := identNode ; /* terminal node */
 
-determinantField := IdentNode ;
+determinantField := identNode ; /* terminal node */
 
-varSizeFieldType := qualidentNode ;
+varSizeFieldType := qualidentNode ; /* terminal node */
 ```
 
 
@@ -970,33 +1093,59 @@ statementSeqNode :=
 
 There are eleven types of statement nodes:
 
-`ASSIGN`, `PCALL `, `RETURN`, `WITH`, `IF`, `SWITCH`, `LOOP`, `WHILE`, `REPEAT`, `FORTO`, `EXIT`.
+[`ASSIGN`](#assignment-node),
+[`PCALL`](#procedure-call-node),
+[`RETURN`](#return-statement-node),
+[`WITH`](#with-statement-node),
+[`IF`](#if-statement-node),
+[`SWITCH`](#case-statement-node),
+[`LOOP`](#loop-statement-node),
+[`WHILE`](#while-statement-node),
+[`REPEAT`](#repeat-statement-node),
+[`FORTO`](#for-statement-node),
+[`EXIT`](#exit-statement-node).
 
 ![stmt-label](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/stmt-label.png)
 
 ```
 statementNode :=
-  ASSIGN | controlStmt | WITH
+  assignmentNode | controlStmt | withStmtNode
   ;
 ```
 
 Nine statement nodes represent control statements:
 
+[`PCALL`](#procedure-call-node),
+[`RETURN`](#return-statement-node),
+[`IF`](#if-statement-node),
+[`SWITCH`](#case-statement-node),
+[`LOOP`](#loop-statement-node),
+[`WHILE`](#while-statement-node),
+[`REPEAT`](#repeat-statement-node),
+[`FORTO`](#for-statement-node),
+[`EXIT`](#exit-statement-node).
+
 ![ctrlstmt-label](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/ctrlstmt-label.png)
 
 ```
 controlStmt :=
-  PCALL | RETURN | IF | SWITCH | loopCtrlStmt
+  procCallNode | returnStmtNode | ifStmtNode | caseStmtNode | loopCtrlStmt
   ;
 ```
 
 Five statement nodes represent loop control statements:
 
+[`LOOP`](#loop-statement-node),
+[`WHILE`](#while-statement-node),
+[`REPEAT`](#repeat-statement-node),
+[`FORTO`](#for-statement-node),
+[`EXIT`](#exit-statement-node).
+
 ![loopctrlstmt-label](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/loopctrlstmt-label.png)
 
 ```
 loopCtrlStatement :=
-  loopStmtNode | whileStmtNode | repeatStmtNode | ForToStmtNode | EXIT
+  loopStmtNode | whileStmtNode | repeatStmtNode | ForToStmtNode | exitStmtNode
   ;
 ```
 
@@ -1167,7 +1316,7 @@ The `FORTO` node encodes a `FOR` statement.
 
 #### S-Expression ####
 ```
-forStmtNode :=
+forToStmtNode :=
   '(' FORTO identNode startValue endValue stepValue statementSeqNode ')'
   ;
 
@@ -1303,9 +1452,9 @@ range :=
   '(' RANGE lowerValue upperValue ')'
   ;
 
-lowerValue := expr ;
+lowerValue := exprNode ;
 
-upperValue := expr ;
+upperValue := exprNode ;
 ```
 
 
@@ -1342,14 +1491,6 @@ arrayIndexNode :=
   ;
 
 subscript := exprNode ;
-
-exprNode :=
-  negNode |  notNode | eqNode | neqNode | ltNode | ltEqNode | gtNode |
-  gtEqNode | inNode | plusNode | minusNode | orNode | asteriskNode |
-  solidusNode | divNode | modulusNode | andNode | designator |
-  intValNode | realValNode | chrValNode | quotedValNode |
-  funcCallNode | setValNode
-  ;
 ```
 
 
@@ -1399,64 +1540,106 @@ pointer :=
 
 There are 25 nodes that may represent expressions or sub-expressions:
 
-`NOT`, `AND `, `OR`, `EQ`, `NEQ`, `LT`, `LTEQ`, `GT`, `GTEQ`, `IN`,
-`NEG`, `PLUS`, `MINUS`, `STAR`, `SLASH`, `DIV`, `MOD`, `SETDIFF`,
-`DESIG `, `FCALL `, `SETVAL `, `INTVAL`, `REALVAL`, `CHRVAL`, `QUOTEDVAL`.
+[`NOT`](#logical-negation-expression-node),
+[`AND`](#logical-conjunction-expression-node),
+[`OR`](#logical-disjunction-expression-node),
+[`EQ`](#equality-expression-node),
+[`NEQ`](#inequality-expression-node),
+[`LT`](#less-than-expression-node),
+[`LTEQ`](#less-than-or-equal-expression-node),
+[`GT`](#greater-than-expression-node),
+[`GTEQ`](#greater-than-or-equal-expression-node),
+[`IN`](#set-membership-expression-node),
+[`NEG`](#arithmetic-negation-expression-node),
+[`PLUS`](#plus-expression-node),
+[`MINUS`](#minus-expression-node),
+[`STAR`](#star-expression-node),
+[`SLASH`](#slash-expression-node),
+[`DIV`](#euclidean-division-expression-node),
+[`MOD`](#remainder-of-euclidean-division-expression-node),
+[`SETDIFF`](#set-difference-expression-node),
+[`DESIG`](#designator-node),
+[`FCALL`](#function-call-expression-node),
+[`SETVAL`](#set-value-expression-node).
+[`INTVAL`](#whole-number-value-node),
+[`REALVAL`](#real-number-value-node),
+[`CHRVAL`](#character-code-value-node),
+[`QUOTEDVAL`](#quoted-character-or-string-value-node).
 
 ![expr-label](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/expr-label.png)
 
 ```
 expr :=
   boolExpr | relationalExpr | arithmeticExpr |
-  DESIG | FCALL | SETVAL | literalValue
+  designator | funcCallNode | setValNode | literalValue
   ;
 ```
 
+
 There are three boolean expression nodes:
 
-`NOT`, `AND`, `OR`.
+[`NOT`](#logical-negation-expression-node),
+[`AND`](#logical-conjunction-expression-node),
+[`OR`](#logical-disjunction-expression-node).
 
 ![boolexpr-label](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/boolexpr-label.png)
 
 ```
 boolExpr :=
-  NOT | AND | OR
+  notNode | andNode | orNode
   ;
 ```
 
 There are seven relational expression nodes:
 
-`EQ`, `NEQ`, `LT`, `LTEQ`, `GT`, `GTEQ`, `IN`.
+[`EQ`](#equality-expression-node),
+[`NEQ`](#inequality-expression-node),
+[`LT`](#less-than-expression-node),
+[`LTEQ`](#less-than-or-equal-expression-node),
+[`GT`](#greater-than-expression-node),
+[`GTEQ`](#greater-than-or-equal-expression-node),
+[`IN`](#set-membership-expression-node).
 
 ![relexpr-label](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/relexpr-label.png)
 
 ```
 relationalExpr :=
-  EQ | NEQ | LT | LTEQ | GT | GTEQ | IN
+  eqNode | neqNode | ltNode | ltEqNode | gtNode | gtEqNode | inNode
   ;
 ```
 
 There are eight arithmetic expression nodes:
 
-`NEG`, `PLUS`, `MINUS`, `STAR`, `SLASH`, `DIV`, `MOD`, `SETDIFF`.
+[`NEG`](#arithmetic-negation-expression-node),
+[`PLUS`](#plus-expression-node),
+[`MINUS`](#minus-expression-node),
+[`STAR`](#star-expression-node),
+[`SLASH`](#slash-expression-node),
+[`DIV`](#euclidean-division-expression-node),
+[`MOD`](#remainder-of-euclidean-division-expression-node),
+[`SETDIFF`](#set-difference-expression-node).
 
 ![arithmexpr-label](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/arithmexpr-label.png)
 
 ```
 arithmeticExpr :=
-  NEG | PLUS | MINUS | STAR | SLASH | DIV | MOD | SETDIFF
+  negNode | plusNode | minusNode | starNode | slashNode |
+  divNode | modulusNode | setDiffNode
   ;
 ```
 
 There are four literal value expression nodes:
 
-`INTVAL`, `REALVAL`, `CHRVAL`, `QUOTEDVAL`.
+[`INTVAL`](#whole-number-value-node),
+[`REALVAL`](#real-number-value-node),
+[`CHRVAL`](#character-code-value-node),
+[`QUOTEDVAL`](#quoted-character-or-string-value-node).
 
 ![litval-label](https://github.com/m2sf/m2-ast-node-Diagrams/blob/master/png/litval-label.png)
 
 ```
 literalValue :=
-  INTVAL | REALVAL | CHRVAL | QUOTEDVAL
+  intValNode | realValNode | chrValNode | quotedValNode
   ;
 ```
 
