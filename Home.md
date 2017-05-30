@@ -3,7 +3,7 @@ Welcome to the Wiki of the M2Sharp Modula-2 Compiler & Translator Project
 
 ### Objective ###
 
-The objective of this project is to develop a highly portable, reliable, readable and maintainable multi-dialect Modula-2 to C# translator and via-C# compiler that is feature compatible with the M2C and [M2J](https://github.com/m2sf/m2j) translators/compilers.
+The objective of this project is to develop a highly portable, reliable, readable and maintainable multi-dialect Modula-2 to C# translator and via-C# compiler that is feature compatible with the [M2C](https://github.com/trijezdci/m2c) and [M2J](https://github.com/m2sf/m2j) translators/compilers.
 
 ### Purpose ###
 
