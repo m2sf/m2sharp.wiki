@@ -29,7 +29,6 @@
 
 #### AltComponentChar1 # Component Char (Insert Version) #####
 ![Component Char (Insert Version)](https://github.com/m2sf/M2C-M2J-M2Sharp-Pathname-Syntax-Diagrams/blob/master/png/AltComponentChar1.png)
-<br>&nbsp;<sup>**&bigtriangleup; PIM dialects only**</sup>
 
 #### AltComponentChar2 # Component Char (Insert Version) #####
 ![Component Char (Insert Version)](https://github.com/m2sf/M2C-M2J-M2Sharp-Pathname-Syntax-Diagrams/blob/master/png/AltComponentChar2.png)
