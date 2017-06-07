@@ -1,4 +1,4 @@
-##Posix Pathname Diagrams ##
+## Posix Pathname Diagrams ##
 
 ### Non-Terminals ###
 
