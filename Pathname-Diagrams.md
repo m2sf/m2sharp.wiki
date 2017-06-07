@@ -14,13 +14,13 @@
 
 #### TODO: altPathSubComponent ####
 
-#### parentPath) ####
+#### parentPath ####
 ![Parent Path](https://github.com/m2sf/M2C-M2J-M2Sharp-Pathname-Syntax-Diagrams/blob/master/png/parentPath.png)
 
 #### filenameOnly ####
 ![Filename Only](https://github.com/m2sf/M2C-M2J-M2Sharp-Pathname-Syntax-Diagrams/blob/master/png/filenameOnly.png)
 
-#### Terminals #####
+### Terminals ###
 
 #### ComponentChar ####
 ![Component Char](https://github.com/m2sf/M2C-M2J-M2Sharp-Pathname-Syntax-Diagrams/blob/master/png/ComponentChar.png)
