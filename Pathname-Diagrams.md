@@ -14,7 +14,9 @@
 #### pathSubComponent ####
 ![Path Sub-Component](https://github.com/m2sf/M2C-M2J-M2Sharp-Pathname-Syntax-Diagrams/blob/master/png/pathSubComponent.png)
 
-#### TODO: altPathSubComponent ####
+#### altPathSubComponent ####
+![Alternate Path Sub-Component](https://github.com/m2sf/M2C-M2J-M2Sharp-Pathname-Syntax-Diagrams/blob/master/png/altPathSubComponent.png)
+
 
 #### parentPath ####
 ![Parent Path](https://github.com/m2sf/M2C-M2J-M2Sharp-Pathname-Syntax-Diagrams/blob/master/png/parentPath.png)
