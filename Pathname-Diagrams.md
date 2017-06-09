@@ -29,7 +29,7 @@
 #### ComponentChar ####
 ![Component Char](https://github.com/m2sf/M2C-M2J-M2Sharp-Pathname-Syntax-Diagrams/blob/master/png/posix_ComponentChar.png)
 
-#### AltComponentChar1 # Component Char (Insert Version) #####
+#### AltComponentChar1 # Component Char (MSDOS & OS2) #####
 ![Component Char (Insert Version)](https://github.com/m2sf/M2C-M2J-M2Sharp-Pathname-Syntax-Diagrams/blob/master/png/posix_AltComponentChar1.png)
 
 #### AltComponentChar2 # Component Char (Insert Version) #####
