@@ -92,3 +92,62 @@
 #### ComponentLeadChar ####
 ![Component Lead Char](https://github.com/m2sf/M2C-M2J-M2Sharp-Pathname-Syntax-Diagrams/blob/master/png/win_ComponentLeadChar.png)
 
+## Open VMS Pathname Diagrams ##
+
+### Non-Terminals ###
+
+#### pathname ####
+![Pathname](https://github.com/m2sf/M2C-M2J-M2Sharp-Pathname-Syntax-Diagrams/blob/master/png/vms_pathname.png)
+
+#### absolutePath ####
+![Absolute Path](https://github.com/m2sf/M2C-M2J-M2Sharp-Pathname-Syntax-Diagrams/blob/master/png/vms_absolutePath.png)
+
+#### pathComponent ####
+![Path Component](https://github.com/m2sf/M2C-M2J-M2Sharp-Pathname-Syntax-Diagrams/blob/master/png/posix_pathComponent.png)
+
+#### node ####
+![Node](https://github.com/m2sf/M2C-M2J-M2Sharp-Pathname-Syntax-Diagrams/blob/master/png/vms_node.png)
+
+#### device ####
+![Device](https://github.com/m2sf/M2C-M2J-M2Sharp-Pathname-Syntax-Diagrams/blob/master/png/vms_device.png)
+
+#### parentPath ####
+![Parent Path](https://github.com/m2sf/M2C-M2J-M2Sharp-Pathname-Syntax-Diagrams/blob/master/png/posix_parentPath.png)
+
+#### headComponent ####
+![Head Component](https://github.com/m2sf/M2C-M2J-M2Sharp-Pathname-Syntax-Diagrams/blob/master/png/vms_headComponent.png)
+
+#### directory ####
+![Directory](https://github.com/m2sf/M2C-M2J-M2Sharp-Pathname-Syntax-Diagrams/blob/master/png/vms_directory.png)
+
+#### relativePath ####
+![Relative Path](https://github.com/m2sf/M2C-M2J-M2Sharp-Pathname-Syntax-Diagrams/blob/master/png/vms_relativePath.png)
+
+#### childPath ####
+![Child Path](https://github.com/m2sf/M2C-M2J-M2Sharp-Pathname-Syntax-Diagrams/blob/master/png/vms_childPath.png)
+
+#### parentPath ####
+![Parent Path](https://github.com/m2sf/M2C-M2J-M2Sharp-Pathname-Syntax-Diagrams/blob/master/png/vms_parentPath.png)
+
+#### dirPath ####
+![Directory Path](https://github.com/m2sf/M2C-M2J-M2Sharp-Pathname-Syntax-Diagrams/blob/master/png/vms_dirPath.png)
+
+#### filename ####
+![Filename](https://github.com/m2sf/M2C-M2J-M2Sharp-Pathname-Syntax-Diagrams/blob/master/png/vms_filename.png)
+
+#### tailComponent ####
+![Tail Component](https://github.com/m2sf/M2C-M2J-M2Sharp-Pathname-Syntax-Diagrams/blob/master/png/vms_tailComponent.png)
+
+### Terminals ###
+
+#### HeadComponentChar ####
+![Head Component Char](https://github.com/m2sf/M2C-M2J-M2Sharp-Pathname-Syntax-Diagrams/blob/master/png/vms_HeadComponentChar.png)
+
+#### HeadComponentLeadChar: Component Char (MS-DOS and OS/2) #####
+![Head Component Lead Char (Insert Version)](https://github.com/m2sf/M2C-M2J-M2Sharp-Pathname-Syntax-Diagrams/blob/master/png/vms_HeadComponentLeadChar.png)
+
+#### TailComponentChar ####
+![Tail Component Char](https://github.com/m2sf/M2C-M2J-M2Sharp-Pathname-Syntax-Diagrams/blob/master/png/vms_TailComponentChar.png)
+
+#### TailComponentLeadChar: Component Char (MS-DOS and OS/2) #####
+![Tail Component Lead Char (Insert Version)](https://github.com/m2sf/M2C-M2J-M2Sharp-Pathname-Syntax-Diagrams/blob/master/png/vms_TailComponentLeadChar.png)
