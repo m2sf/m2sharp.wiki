@@ -32,10 +32,10 @@
 #### AltComponentChar1: Component Char (MS-DOS and OS/2) #####
 ![Component Char (Insert Version)](https://github.com/m2sf/M2C-M2J-M2Sharp-Pathname-Syntax-Diagrams/blob/master/png/posix_AltComponentChar1.png)
 
-#### AltComponentChar2: Component Char (OpenVMS) #####
+#### AltComponentChar2 #####
 ![Component Char (Insert Version)](https://github.com/m2sf/M2C-M2J-M2Sharp-Pathname-Syntax-Diagrams/blob/master/png/posix_AltComponentChar2.png)
 
-#### AltComponentChar3: Component Char (Insert Version) #####
+#### AltComponentChar3#####
 ![Component Char (Insert Version)](https://github.com/m2sf/M2C-M2J-M2Sharp-Pathname-Syntax-Diagrams/blob/master/png/posix_AltComponentChar3.png)
 
 #### ComponentLeadChar ####
@@ -143,11 +143,11 @@
 #### HeadComponentChar ####
 ![Head Component Char](https://github.com/m2sf/M2C-M2J-M2Sharp-Pathname-Syntax-Diagrams/blob/master/png/vms_HeadComponentChar.png)
 
-#### HeadComponentLeadChar: Component Char (MS-DOS and OS/2) #####
+#### HeadComponentLeadChar #####
 ![Head Component Lead Char (Insert Version)](https://github.com/m2sf/M2C-M2J-M2Sharp-Pathname-Syntax-Diagrams/blob/master/png/vms_HeadComponentLeadChar.png)
 
 #### TailComponentChar ####
 ![Tail Component Char](https://github.com/m2sf/M2C-M2J-M2Sharp-Pathname-Syntax-Diagrams/blob/master/png/vms_TailComponentChar.png)
 
-#### TailComponentLeadChar: Component Char (MS-DOS and OS/2) #####
+#### TailComponentLeadChar #####
 ![Tail Component Lead Char (Insert Version)](https://github.com/m2sf/M2C-M2J-M2Sharp-Pathname-Syntax-Diagrams/blob/master/png/vms_TailComponentLeadChar.png)
