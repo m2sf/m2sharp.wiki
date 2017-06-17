@@ -9,7 +9,7 @@
 ![Root Path](https://github.com/m2sf/M2C-M2J-M2Sharp-Pathname-Syntax-Diagrams/blob/master/png/amiga_rootPath.png)
 
 #### devname ####
-![Device Name](https://github.com/m2sf/M2C-M2J-M2Sharp-Pathname-Syntax-Diagrams/blob/master/png/amiga_devname.png)
+![Device Name](https://github.com/m2sf/M2C-M2J-M2Sharp-Pathname-Syntax-Diagrams/blob/master/png/amiga_device.png)
 
 #### parentPath ####
 ![Parent Path](https://github.com/m2sf/M2C-M2J-M2Sharp-Pathname-Syntax-Diagrams/blob/master/png/amiga_parentPath.png)
@@ -44,7 +44,7 @@
 ![Component Lead Char](https://github.com/m2sf/M2C-M2J-M2Sharp-Pathname-Syntax-Diagrams/blob/master/png/amiga_ComponentLeadChar.png)
 
 #### Digit ####
-!Digit](https://github.com/m2sf/M2C-M2J-M2Sharp-Pathname-Syntax-Diagrams/blob/master/png/amiga_Digit.png)
+![Digit](https://github.com/m2sf/M2C-M2J-M2Sharp-Pathname-Syntax-Diagrams/blob/master/png/amiga_Digit.png)
 
 #### Letter ####
 ![Letter](https://github.com/m2sf/M2C-M2J-M2Sharp-Pathname-Syntax-Diagrams/blob/master/png/amiga_Letter.png)
