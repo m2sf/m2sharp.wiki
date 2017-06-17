@@ -1,3 +1,54 @@
+## Amiga Pathname Diagrams ##
+
+### Non-Terminals ###
+
+#### pathname ####
+![Pathname](https://github.com/m2sf/M2C-M2J-M2Sharp-Pathname-Syntax-Diagrams/blob/master/png/amiga_pathname.png)
+
+#### rootPath ####
+![Root Path](https://github.com/m2sf/M2C-M2J-M2Sharp-Pathname-Syntax-Diagrams/blob/master/png/amiga_rootPath.png)
+
+#### devname ####
+![Device Name](https://github.com/m2sf/M2C-M2J-M2Sharp-Pathname-Syntax-Diagrams/blob/master/png/amiga_devname.png)
+
+#### parentPath ####
+![Parent Path](https://github.com/m2sf/M2C-M2J-M2Sharp-Pathname-Syntax-Diagrams/blob/master/png/amiga_parentPath.png)
+
+#### relativePath ####
+![Relative Path](https://github.com/m2sf/M2C-M2J-M2Sharp-Pathname-Syntax-Diagrams/blob/master/png/amiga_relativePath.png)
+
+#### pathComponent ####
+![Path Component](https://github.com/m2sf/M2C-M2J-M2Sharp-Pathname-Syntax-Diagrams/blob/master/png/amiga_pathComponent.png)
+
+#### pathSubComponent ####
+![Path Sub-Component](https://github.com/m2sf/M2C-M2J-M2Sharp-Pathname-Syntax-Diagrams/blob/master/png/amiga_pathSubComponent.png)
+
+#### filenameOnly ####
+![Filename Only](https://github.com/m2sf/M2C-M2J-M2Sharp-Pathname-Syntax-Diagrams/blob/master/png/amiga_filenameOnly.png)
+
+### Terminals ###
+
+#### ComponentChar ####
+![Component Char](https://github.com/m2sf/M2C-M2J-M2Sharp-Pathname-Syntax-Diagrams/blob/master/png/amiga_ComponentChar.png)
+
+#### AltComponentChar1 ####
+![Alternative Component Char 1](https://github.com/m2sf/M2C-M2J-M2Sharp-Pathname-Syntax-Diagrams/blob/master/png/amiga_AltComponentChar1.png)
+
+#### AltComponentChar2 ####
+![Alternative Component Char 2](https://github.com/m2sf/M2C-M2J-M2Sharp-Pathname-Syntax-Diagrams/blob/master/png/amiga_AltComponentChar2.png)
+
+#### AltComponentChar3 ####
+![Alternative Component Char 3](https://github.com/m2sf/M2C-M2J-M2Sharp-Pathname-Syntax-Diagrams/blob/master/png/amiga_AltComponentChar3.png)
+
+#### ComponentLeadChar ####
+![Component Lead Char](https://github.com/m2sf/M2C-M2J-M2Sharp-Pathname-Syntax-Diagrams/blob/master/png/amiga_ComponentLeadChar.png)
+
+#### Digit ####
+!Digit](https://github.com/m2sf/M2C-M2J-M2Sharp-Pathname-Syntax-Diagrams/blob/master/png/amiga_Digit.png)
+
+#### Letter ####
+![Letter](https://github.com/m2sf/M2C-M2J-M2Sharp-Pathname-Syntax-Diagrams/blob/master/png/amiga_Letter.png)
+
 ## Posix Pathname Diagrams ##
 
 ### Non-Terminals ###
