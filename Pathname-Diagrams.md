@@ -65,12 +65,12 @@
 #### pathComponent ####
 ![Path Component](https://github.com/m2sf/M2C-M2J-M2Sharp-Pathname-Syntax-Diagrams/blob/master/png/posix_pathComponent.png)
 
-#### pathSubComponent ####
+#### pathSubComponent (default) ####
 ![Path Sub-Component](https://github.com/m2sf/M2C-M2J-M2Sharp-Pathname-Syntax-Diagrams/blob/master/png/posix_pathSubComponent.png)
 
-#### altPathSubComponent ####
+#### pathSubComponent (option) ####
 ![Alternate Path Sub-Component](https://github.com/m2sf/M2C-M2J-M2Sharp-Pathname-Syntax-Diagrams/blob/master/png/posix_altPathSubComponent.png)
-<br>&nbsp;<sup>**&bigtriangleup; When PathCompMayContainSpace is True **</sup>
+<br>&nbsp;**<sup>&bigtriangleup; When PathCompMayContainSpace is True</sup>**
 
 #### parentPath ####
 ![Parent Path](https://github.com/m2sf/M2C-M2J-M2Sharp-Pathname-Syntax-Diagrams/blob/master/png/posix_parentPath.png)
@@ -80,20 +80,20 @@
 
 ### Terminals ###
 
-#### ComponentChar ####
+#### ComponentChar (default) ####
 ![Component Char](https://github.com/m2sf/M2C-M2J-M2Sharp-Pathname-Syntax-Diagrams/blob/master/png/posix_ComponentChar.png)
 
-#### AltComponentChar1 #####
+#### ComponentChar (option 1) #####
 ![Component Char (Insert Version)](https://github.com/m2sf/M2C-M2J-M2Sharp-Pathname-Syntax-Diagrams/blob/master/png/posix_AltComponentChar1.png)
-<br>&nbsp;<sup>**&bigtriangleup; When PathCompMayContainTilde is True **</sup>
+<br>&nbsp;**<sup>&bigtriangleup; When PathCompMayContainTilde is True</sup>**
 
-#### AltComponentChar2 #####
+#### ComponentChar (option 2) #####
 ![Component Char (Insert Version)](https://github.com/m2sf/M2C-M2J-M2Sharp-Pathname-Syntax-Diagrams/blob/master/png/posix_AltComponentChar2.png)
-<br>&nbsp;<sup>**&bigtriangleup; When PathCompMayContainCaret is True **</sup>
+<br>&nbsp;**<sup>&bigtriangleup; When PathCompMayContainCaret is True</sup>**
 
-#### AltComponentChar3 #####
+#### ComponentChar (option 1 & 2) #####
 ![Component Char (Insert Version)](https://github.com/m2sf/M2C-M2J-M2Sharp-Pathname-Syntax-Diagrams/blob/master/png/posix_AltComponentChar3.png)
-<br>&nbsp;<sup>**&bigtriangleup; When PathCompMayContainTilde and PathCompMayContainCaret are True **</sup>
+<br>&nbsp;**<sup>&bigtriangleup; When PathCompMayContainTilde and PathCompMayContainCaret are True</sup>**
 
 #### ComponentLeadChar ####
 ![Component Lead Char](https://github.com/m2sf/M2C-M2J-M2Sharp-Pathname-Syntax-Diagrams/blob/master/png/posix_ComponentLeadChar.png)
