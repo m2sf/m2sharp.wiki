@@ -28,20 +28,20 @@
 
 ### Terminals ###
 
-#### ComponentChar ####
+#### ComponentChar (default) ####
 ![Component Char](https://github.com/m2sf/M2C-M2J-M2Sharp-Pathname-Syntax-Diagrams/blob/master/png/amiga_ComponentChar.png)
 
-#### AltComponentChar1 ####
+#### ComponentChar (option 1) ####
 ![Alternative Component Char 1](https://github.com/m2sf/M2C-M2J-M2Sharp-Pathname-Syntax-Diagrams/blob/master/png/amiga_AltComponentChar1.png)
-<br>&nbsp;<sup>**&bigtriangleup; When PathCompMayContainTilde is True **</sup>
+<br>&nbsp;**<sup>&bigtriangleup; When PathCompMayContainTilde is True</sup>**
 
-#### AltComponentChar2 ####
+#### ComponentChar (option 2) ####
 ![Alternative Component Char 2](https://github.com/m2sf/M2C-M2J-M2Sharp-Pathname-Syntax-Diagrams/blob/master/png/amiga_AltComponentChar2.png)
-<br>&nbsp;<sup>**&bigtriangleup; When PathCompMayContainCaret is True **</sup>
+<br>&nbsp;**<sup>&bigtriangleup; When PathCompMayContainCaret is True</sup>**
 
-#### AltComponentChar3 ####
+#### ComponentChar (options 1 & 2) ####
 ![Alternative Component Char 3](https://github.com/m2sf/M2C-M2J-M2Sharp-Pathname-Syntax-Diagrams/blob/master/png/amiga_AltComponentChar3.png)
-<br>&nbsp;<sup>**&bigtriangleup; When PathCompMayContainTilde and PathCompMayContainCaret are True **</sup>
+<br>&nbsp;**<sup>&bigtriangleup; When PathCompMayContainTilde and PathCompMayContainCaret are True </sup>**
 
 #### ComponentLeadChar ####
 ![Component Lead Char](https://github.com/m2sf/M2C-M2J-M2Sharp-Pathname-Syntax-Diagrams/blob/master/png/amiga_ComponentLeadChar.png)
@@ -128,12 +128,12 @@
 
 ### Terminals ###
 
-#### ComponentChar ####
+#### ComponentChar (default) ####
 ![Component Char](https://github.com/m2sf/M2C-M2J-M2Sharp-Pathname-Syntax-Diagrams/blob/master/png/win_ComponentChar.png)
 
-#### AltComponentChar ####
+#### ComponentChar (option 1) ####
 ![Alternative Component Char](https://github.com/m2sf/M2C-M2J-M2Sharp-Pathname-Syntax-Diagrams/blob/master/png/win_AltComponentChar.png)
-<br>&nbsp;<sup>**&bigtriangleup; When PathCompMayContainCaret is True **</sup>
+<br>&nbsp;**<sup>&bigtriangleup; When PathCompMayContainCaret is True</sup>**
 
 #### ComponentLeadChar ####
 ![Component Lead Char](https://github.com/m2sf/M2C-M2J-M2Sharp-Pathname-Syntax-Diagrams/blob/master/png/win_ComponentLeadChar.png)
@@ -156,9 +156,6 @@
 
 #### device ####
 ![Device](https://github.com/m2sf/M2C-M2J-M2Sharp-Pathname-Syntax-Diagrams/blob/master/png/vms_device.png)
-
-#### parentPath ####
-![Parent Path](https://github.com/m2sf/M2C-M2J-M2Sharp-Pathname-Syntax-Diagrams/blob/master/png/posix_parentPath.png)
 
 #### headComponent ####
 ![Head Component](https://github.com/m2sf/M2C-M2J-M2Sharp-Pathname-Syntax-Diagrams/blob/master/png/vms_headComponent.png)
