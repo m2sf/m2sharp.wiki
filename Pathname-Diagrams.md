@@ -170,7 +170,7 @@
 ![Child Path](https://github.com/m2sf/M2C-M2J-M2Sharp-Pathname-Syntax-Diagrams/blob/master/png/vms_childPath.png)
 
 #### parentPath ####
-![Parent Path](https://github.com/m2sf/M2C-M2J-M2Sharp-Pathname-Syntax-Diagrams/png/vms_parentPath.png)
+![Parent Path](https://github.com/m2sf/M2C-M2J-M2Sharp-Pathname-Syntax-Diagrams/blob/master/png/vms_parentPath.png)
 
 #### dirPath ####
 ![Directory Path](https://github.com/m2sf/M2C-M2J-M2Sharp-Pathname-Syntax-Diagrams/blob/master/png/vms_dirPath.png)
