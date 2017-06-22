@@ -131,7 +131,7 @@
 #### ComponentChar (default) ####
 ![Component Char](https://github.com/m2sf/M2C-M2J-M2Sharp-Pathname-Syntax-Diagrams/blob/master/png/win_ComponentChar.png)
 
-#### ComponentChar (option 1) ####
+#### ComponentChar (option) ####
 ![Alternative Component Char](https://github.com/m2sf/M2C-M2J-M2Sharp-Pathname-Syntax-Diagrams/blob/master/png/win_AltComponentChar.png)
 <br>&nbsp;**<sup>&bigtriangleup; When PathCompMayContainCaret is True</sup>**
 
@@ -170,7 +170,7 @@
 ![Child Path](https://github.com/m2sf/M2C-M2J-M2Sharp-Pathname-Syntax-Diagrams/blob/master/png/vms_childPath.png)
 
 #### parentPath ####
-![Parent Path](https://github.com/m2sf/M2C-M2J-M2Sharp-Pathname-Syntax-Diagrams/png/vms_parentPath.png)
+![Parent Path](https://github.com/m2sf/M2C-M2J-M2Sharp-Pathname-Syntax-Diagrams/blob/master/png/vms_parentPath.png)
 
 #### dirPath ####
 ![Directory Path](https://github.com/m2sf/M2C-M2J-M2Sharp-Pathname-Syntax-Diagrams/blob/master/png/vms_dirPath.png)
