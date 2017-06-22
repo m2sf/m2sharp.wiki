@@ -149,7 +149,7 @@
 ![Absolute Path](https://github.com/m2sf/M2C-M2J-M2Sharp-Pathname-Syntax-Diagrams/blob/master/png/vms_absolutePath.png)
 
 #### pathComponent ####
-![Path Component](https://github.com/m2sf/M2C-M2J-M2Sharp-Pathname-Syntax-Diagrams/blob/master/png/posix_pathComponent.png)
+![Path Component](https://github.com/m2sf/M2C-M2J-M2Sharp-Pathname-Syntax-Diagrams/blob/master/png/vms_pathComponent.png)
 
 #### node ####
 ![Node](https://github.com/m2sf/M2C-M2J-M2Sharp-Pathname-Syntax-Diagrams/blob/master/png/vms_node.png)
