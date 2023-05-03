@@ -40,10 +40,12 @@ The M2Sharp compiler will run on any operating system with a .NET or Mono execut
 
 The M2Sharp compiler will be integrated with Vim, possibly with MS Visual Studio and Xamarin Studio.
 
-### Collaboration ###
+### Contact ###
 
-If you would like to contribute to the project, please get in touch by email
+If you have questions or would like to contribute to the project, get in touch via
 
-trijezdci (gmail)
+* [Modula2 Telegram group](https://t.me/+hTKSWC2mWoM1OGVl) chat
+
+* [email](mailto:REMOVE+REVERSE.com.gmail@trijezdci) to the project maintainer
 
 +++
